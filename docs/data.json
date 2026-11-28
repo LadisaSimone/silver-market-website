@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:44:16Z",
+  "updated_at": "2026-11-28T21:10:03Z",
   "price": {
     "value": 43.23,
     "change": 0.0,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-11-23",
-        "close": 42.631759
-      },
-      {
         "date": "2026-11-24",
         "close": 41.766037
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-11-27",
-        "close": 43.329919
+        "close": 43.322425
+      },
+      {
+        "date": "2026-11-28",
+        "close": 43.23
       }
     ],
     "1M": [
-      {
-        "date": "2026-10-29",
-        "close": 52.822413
-      },
       {
         "date": "2026-10-30",
         "close": 50.317267
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-11-27",
-        "close": 43.329919
+        "close": 43.322425
+      },
+      {
+        "date": "2026-11-28",
+        "close": 43.23
       }
     ],
     "3M": [
-      {
-        "date": "2026-09-24",
-        "close": 63.928903
-      },
       {
         "date": "2026-09-25",
         "close": 64.303987
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-11-27",
-        "close": 43.329919
+        "close": 43.322425
+      },
+      {
+        "date": "2026-11-28",
+        "close": 43.23
       }
     ],
     "1Y": [
-      {
-        "date": "2026-03-21",
-        "close": 67.938
-      },
       {
         "date": "2026-03-22",
         "close": 67.996433
@@ -1430,7 +1426,11 @@
       },
       {
         "date": "2026-11-27",
-        "close": 43.329919
+        "close": 43.322425
+      },
+      {
+        "date": "2026-11-28",
+        "close": 43.23
       }
     ]
   },
@@ -1438,79 +1438,79 @@
     "score": 5,
     "label": "Neutral",
     "sentiment": "neutral",
-    "summary": "Elevated US bond yields and persistent dollar strength are pressuring silver's structural appeal despite today's sentiment-driven bounce on Beijing policy support. Technical oversold conditions and risk-on positioning offer near-term tactical relief, but the 4.94% yield headwind remains the dominant macro constraint on a sustained rally.",
-    "watch": "US 10-year yield direction and any Fed commentary that might signal a retreat from restrictive rate policy.",
+    "summary": "Elevated US bond yields and dollar strength remain primary headwinds, offsetting bullish Beijing stimulus sentiment and oversold technical setups. Short-term mean-reversion bounce appears underway, but macro resistance at current yield and DXY levels caps conviction.",
+    "watch": "US 10Y yields and Fed rate-hike commentary for sustained breakdown below 4.90% or DXY weakness below 103.50 to confirm rally durability.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Sentiment Risk-On Rebound",
-      "status": "supportive",
-      "icon": "people",
-      "reason": "Beijing stock-market support announced today; 20+ news articles confirm silver surge narrative with consistent bullish tone across multiple geographies and timeframes."
-    },
-    {
-      "label": "Technical Oversold Bounce",
-      "status": "supportive",
-      "icon": "trend",
-      "reason": "RSI 38.9 (oversold threshold) plus 4.76% intraday move and -18.4% from 30-day high form textbook mean-reversion setup with quantitative confirmation."
-    },
-    {
-      "label": "Elevated Real Rates Headwind",
+      "label": "Rising US Treasury Yields & Strong Dollar Headwinds",
       "status": "risk",
       "icon": "bank",
-      "reason": "US 10Y yield 4.94% (+9bps today) remains structurally elevated; DXY +20bps sustains dollar strength\u2014both persistent macro headwinds offset sentiment/technical gains."
+      "reason": "US 10Y +9bps to 4.94% and DXY +19bps to 104.01 establish dual bearish macro headwind; quantitative data confirms persistent rate/dollar strength resistance."
+    },
+    {
+      "label": "Bullish News Sentiment & Recovery Rally",
+      "status": "supportive",
+      "icon": "people",
+      "reason": "20+ news sources confirm 5\u201310% silver surge, Beijing stimulus catalyst, and joint gold\u2013silver recovery; unified bullish tone across multiple independent outlets."
+    },
+    {
+      "label": "Oversold Technicals & Mean-Reversion Setup",
+      "status": "supportive",
+      "icon": "trend",
+      "reason": "RSI 41 at oversold threshold and -18.4% drawdown from 30d high create classic short-term bounce setup; quantitative mean-reversion signal present."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only suggests participation but magnitude of institutional buying remains unconfirmed at medium confidence."
+      "reason": "No direct SLV fund flow data available; volume proxy only. Score reflects neutral baseline pending confirmation of institutional positioning."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No sector-specific or industrial demand signals in news or data today; score reflects absence of information rather than weakness in actual demand."
+      "reason": "No sector-specific or industrial demand signals in data or news today. Score reflects absence of relevant evidence; no headwind, no tailwind detected."
     }
   ],
   "stories": [
     {
-      "title": "Gold and Silver Jump as Beijing Vows to Support China's Stock Market - BullionVault",
-      "summary": "Gold and Silver Jump as Beijing Vows to Support China's Stock MarketBullionVault",
-      "time_ago": "27m ago",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3QtQ1Q0VTFYTUJFQW81NW5aY3gyYkNPLXNaVVBjWkdZb3MydlIyZzUwT2Z6MFZzem95WDdpcmRIeV9id0p6OThfWUVYc3NSRXMtU3BwT1dkd2FEeHF6YlBoRlhLMEdPeEU4aG8wRzRvTUhjcFBJb19HUlZHRzFjQnQwZkdRVVVZQ3NpY21BUnVWVnYt?oc=5"
+      "title": "Silver Rate Today in Uttar Pradesh (29 Nov 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Uttar Pradesh (29 Nov 2026)Kotak Neo",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
     },
     {
-      "title": "Silver Price Today: Silver Rises 5.28% on November 27, 2026 - USA Today",
-      "summary": "Silver Price Today: Silver Rises 5.28% on November 27, 2026USA Today",
-      "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXJiendZSkhaclBjalVwc0F6dUVHX3NWRTBIbVFjMnBRaDJ3TS1TNHVCTVZIb3MxYjdBcHcweHh2a0xneGhZRzBKQWtXTkh2dXh4UkpjS2p4SHBSZUxRSGs3VkdBcHBnaVppRnROTjZZY09XS3pOZTFtS0x1WWhhYjI4QmYtY3hsQTUyNkh5X1N5VWlmNXdSS0t4eU1qYWZmcXJJTmZB?oc=5"
+      "title": "Gold price remains stable as silver edges up Rs 85 per tola in a week - myRepublica",
+      "summary": "Gold price remains stable as silver edges up Rs 85 per tola in a weekmyRepublica",
+      "time_ago": "8h ago",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakZ3X1RwNU9wcFJORElBb3Z3a1NfM25jUEdBd3BQUDF3aUJvaWRGOWFQdzJBT29fTlFtbnRLSkJ3T255MWZYSTY0NFBKYlJ0WTNlYjV5ZXEyQUVNUnl4d3dxNDNRYUExcG5YdEdteDI1bHpmZ19JbURycnJZamxwdFJ0M2NGWGE2NEFXb1V4U3VSX2hwUGRsNHNUcXlvWnlEV0poUWZvLTdoVkNMeFhrQjRGOG0zVlhBdXBYMWxiR3JMZw?oc=5"
     },
     {
-      "title": "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart - Kitco",
-      "summary": "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot ChartKitco",
-      "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMEZVZlBMcVNiamZhXy0zc09ncWhlZDByYTFoUnhVWTBZUExUVXdKYzFGNkUzdGg5cG9EUXZUVXJuaVRITHE1bnhtbw?oc=5"
+      "title": "Gold and Silver Add Over $700 Billion in Market Value as Gold Surpasses $3,600 - Tekedia",
+      "summary": "Gold and Silver Add Over $700 Billion in Market Value as Gold Surpasses $3,600Tekedia",
+      "time_ago": "9h ago",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlVkb240SG9QdHdiOUZxdW5TekhYcHRNUHVJODhkQWdvNHJydDZZa1VXVFhzZTg5ZU94N0kzRU91NXh3a09oWjJhUTB1cmdyczQtWGhha25JZi00Q2M4N1U3VzdGTlhtZ0hpZE5vTWcyX3ZxODRtOUZ2V3NldDQxbkRiQWRKYkgtdjZyM0N0dXMxRnBtajhodE5rT2w5bjlLZGc?oc=5"
     },
     {
-      "title": "Spot Silver Surges 7% Above $44: What Caused the Rise in Silver Prices? - TradingKey",
-      "summary": "Spot Silver Surges 7% Above $44: What Caused the Rise in Silver Prices?TradingKey",
-      "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN2JnQ1ZJRy1fV1c2Q1pSSlJUNVhTMXRvWkFOdUpmN1ZzSFJIUjV1VVI1MGw5YWRFaGRLT3g0b3pRNmx6V21FdVFqZWl0Sy05YndWd3Z1cVRtUEtqNGUwY0VxdDJRRUpYbmEwclV0d3VaWFFua1lEYmhpYXRqalU3SVVINFROWG5uYTA0RjFTSl9CZDV2OGpjUkdiZDh6eXUtRjVDVXpsR3JHVkpKb1dfQWdsbkpMcGFBenpqTVVTTkNONDVwY21wTGhkYw?oc=5"
+      "title": "Silver Rate Today in Chennai (28 Nov 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Chennai (28 Nov 2026)Kotak Neo",
+      "time_ago": "10h ago",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FNkVWOTh5SFZ2dHhYTWszdEtmQVAydUhrRzE5c1RHRUdROWNSM0RLcHB0b0dWcU1FbHRZR1lGWUhBalNxOVV2SDJENjJYSVV2TnBSaHdhNC15cXNOQnAydWdiYXRuamRYVERBU3VZVjJPYVpyaWc?oc=5"
     },
     {
-      "title": "Gold-silver ratio declines: What drives the drop, why it matters, and what it means for bullion prices - Livemint",
-      "summary": "Gold-silver ratio declines: What drives the drop, why it matters, and what it means for bullion pricesLivemint",
-      "time_ago": "5h ago",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb0JzZXQwSjJiZmctalRPWVV6d1lTeWxmMU5zM25KVDRURElTUjdIcUd5STVQWV91d0NRd0g4WFM3QVF0OGxPNkZ6SmpIZFNDN19zMDJnQU12b2FhUktoVEU5cE9LTjA4WDZEdkp1cHhDX1lYYUE2XzlrWW1IR25KYnhQUVVyREVmWkN3VV9FSjJSLWI0Vk0tSDhFazBiNkNkdkVTRlh2OHNtbDJ2cmxtcmUtYS1JcDhleHdDQmlsY3JVZ0FoWUZkMGNwYzgtcFlTMnJ1TFlVNjg0Vkp6Smx4VERRVkZ1S0N0MkVHNC1lTHVBR2U5Qm94WFpn0gH_AUFVX3lxTE9HdEpWSjVUU0NQOWJEa0dCYktOd3JTNHY5TjZrUlZnUVQ4TncyVGVydHk4WnFCZFRxYnJTRTBBejU3TlN1Q1FaY0RZQWgtWVRvRVY2S21KVFplM18xSjNRUldaWEFoTlNqOTNqQmhuVDg5c214MHJUbUtSaGtKY29kZ2gtZE82VEE3SEV2NS1FeHBIc3VQWW42S0RLbDVCdXpfXzZ2Y25UMWZiSnZrYk5DZEVYeUpjUW1ua3Z2Qmhxd0tGU0JLSHZCdXZmV3p2eC16ampVSjRfV0llZG9JSHB1T1NQV2E0dC0tcDItaWw1V2h0VGt4RmFNaGNkcEZsaw?oc=5"
+      "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views - Livemint",
+      "summary": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert viewsLivemint",
+      "time_ago": "12h ago",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTGpCc2lvMzkzcWxEbG1nN21aSkZQLU1IVDU5QjdoNTZrUjN0OUZwN2hkSGlzdUlIZkRya3RDWXVseDNzckRNdkJLbzdIdWU0dDdSTDFSLUZDcXlJV09ERFdZT1BhaEQ1VHJOODVxNWFadzFkTk5HM1BNRE4xMzFGLVl5S19vSkJDMFFqb2pvUGZCNUtCNDlFd0dRSUktV0dRVUEyNGhqc1BnV2NscTQtWFJCM3poZFpzeXppcDkwMDJiWmR4RHVVNlh1SFF2WHR3TjdMZ2ctSXZ4a1ZZVGFFYzVWckhYbVAzbU0zSXN6eXFPUDY2RnlQQkRkYXFvUWNNTW1yd2VMZU42Tmd1TUHSAZMCQVVfeXFMTmxma3NtNUU4Q2VVZmdKOUhyNUpLVFNCaHV6U2dEQmtKc25rT2pvOV96aTlDWlg5dHZPVlZfcENVWGh2YzdjSWpXZVJZcXFaOVJQaW9EMlVYNVpNZFhSWm5IYUlmc0t6QW1OSmJ1aUNkWE9scFpnc24wTG5NZGh6a3B3a2RjcWNpSFBONE5fa3U5bVJLRjVkWVptZ09wbDZacVJUNHBRRmxHOVlnWGZFcEl0SjlGMTNEZEU3UFNaemFSaXM3TGxFZzZrcExQdmR5Yjd0aXhEdG5wd3UxVnlDeU9oYWEwQl9uZWRRWUZYZVdqWlU2bHBra0xpMWs3YVNhVlhwR1ROVTgtOThCNDN3aU45TWc?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
       "value": "104.01",
-      "change": "+0.20%",
+      "change": "+0.19%",
       "direction": "up"
     },
     {
@@ -1527,13 +1527,13 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "84.9",
+      "value": "84.2",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "39",
+      "value": "41",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1547,14 +1547,14 @@
     },
     {
       "label": "ETF Holdings",
-      "value": "503.0M oz",
+      "value": "503.5M oz",
       "change": "",
       "direction": "up",
       "note": "SLV"
     },
     {
       "label": "1M % Change",
-      "value": "-17.97%",
+      "value": "-14.09%",
       "change": "",
       "direction": "down"
     }
