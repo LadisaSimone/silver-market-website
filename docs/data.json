@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:29:37Z",
+  "updated_at": "2026-11-29T21:25:20Z",
   "price": {
     "value": 43.7,
     "change": 0.47,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-11-24",
-        "close": 41.766037
-      },
-      {
         "date": "2026-11-25",
         "close": 40.129262
       },
@@ -37,13 +33,13 @@
       {
         "date": "2026-11-28",
         "close": 43.23
+      },
+      {
+        "date": "2026-11-29",
+        "close": 43.435777
       }
     ],
     "1M": [
-      {
-        "date": "2026-10-30",
-        "close": 50.317267
-      },
       {
         "date": "2026-10-31",
         "close": 49.253953
@@ -159,13 +155,13 @@
       {
         "date": "2026-11-28",
         "close": 43.23
+      },
+      {
+        "date": "2026-11-29",
+        "close": 43.435777
       }
     ],
     "3M": [
-      {
-        "date": "2026-09-25",
-        "close": 64.303987
-      },
       {
         "date": "2026-09-26",
         "close": 64.419
@@ -421,13 +417,13 @@
       {
         "date": "2026-11-28",
         "close": 43.23
+      },
+      {
+        "date": "2026-11-29",
+        "close": 43.435777
       }
     ],
     "1Y": [
-      {
-        "date": "2026-03-22",
-        "close": 67.996433
-      },
       {
         "date": "2026-03-23",
         "close": 67.291831
@@ -1431,86 +1427,96 @@
       {
         "date": "2026-11-28",
         "close": 43.23
+      },
+      {
+        "date": "2026-11-29",
+        "close": 43.435777
       }
     ]
   },
   "outlook": {
-    "score": 5,
-    "label": "Neutral",
-    "sentiment": "neutral",
-    "summary": "Elevated US bond yields and dollar strength remain primary headwinds, offsetting bullish Beijing stimulus sentiment and oversold technical setups. Short-term mean-reversion bounce appears underway, but macro resistance at current yield and DXY levels caps conviction.",
-    "watch": "US 10Y yields and Fed rate-hike commentary for sustained breakdown below 4.90% or DXY weakness below 103.50 to confirm rally durability.",
+    "score": 4,
+    "label": "Moderately Bearish",
+    "sentiment": "bearish",
+    "summary": "Elevated US bond yields at 4.94% (up 9 basis points) and a strengthening dollar are constraining silver's rebound despite coordinated precious metals strength tied to Wall Street recovery and Beijing policy support. Silver's 18.9-point undervaluation versus gold offers some offset, but sentiment gains have not been sufficient to overcome macro headwinds today.",
+    "watch": "US 10-year yields and Fed commentary in the coming days \u2014 a material decline would improve silver's near-term setup.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Rising US Treasury Yields & Strong Dollar Headwinds",
+      "label": "Elevated Yields Constraint",
       "status": "risk",
       "icon": "bank",
-      "reason": "US 10Y +9bps to 4.94% and DXY +19bps to 104.01 establish dual bearish macro headwind; quantitative data confirms persistent rate/dollar strength resistance."
+      "reason": "US 10Y at 4.94% (+9bps) and DXY +22bps represent quantitative headwinds; FXEmpire headline explicitly flags 'yields stay high' as rebound resistance."
     },
     {
-      "label": "Bullish News Sentiment & Recovery Rally",
+      "label": "Silver Undervaluation Vs Gold",
+      "status": "neutral",
+      "icon": "flows",
+      "reason": "Gold/Silver ratio 83.9 trades +18.9 above historical average (quantitative data); undervaluation signal supported by multiple news sources reporting gold/silver surge together."
+    },
+    {
+      "label": "Market Sentiment Recovery",
       "status": "supportive",
       "icon": "people",
-      "reason": "20+ news sources confirm 5\u201310% silver surge, Beijing stimulus catalyst, and joint gold\u2013silver recovery; unified bullish tone across multiple independent outlets."
+      "reason": "News tone bullish (Wall Street rebound, Beijing support, prices surge across 7+ sources); contradicts macro headwinds but insufficient to overcome yield/dollar strength headwinds alone."
     },
     {
-      "label": "Oversold Technicals & Mean-Reversion Setup",
-      "status": "supportive",
+      "label": "Technical Setup",
+      "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 41 at oversold threshold and -18.4% drawdown from 30d high create classic short-term bounce setup; quantitative mean-reversion signal present."
+      "reason": "RSI 43.1 (neutral mid-range) and -17.5% drawdown from 30d high show mixed signals; no clear oversold or breakout setup present, neither confirming nor denying a rebound."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV fund flow data available; volume proxy only. Score reflects neutral baseline pending confirmation of institutional positioning."
+      "reason": "No direct SLV flow data available; volume proxy only limits evidence to directional signals; absence of large inflows/outflows leaves flows genuinely neutral today."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No sector-specific or industrial demand signals in data or news today. Score reflects absence of relevant evidence; no headwind, no tailwind detected."
+      "reason": "No sector-specific or industrial demand signals in market data or news; Mumbai/Delhi retail price reporting provides no demand volume or trend insight."
     }
   ],
   "stories": [
     {
-      "title": "Silver Rate Today in Uttar Pradesh (29 Nov 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Uttar Pradesh (29 Nov 2026)Kotak Neo",
+      "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High - FXEmpire",
+      "summary": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay HighFXEmpire",
+      "time_ago": "13m ago",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemdjdmt6SzdzY3UtSXpfb29YQWExV2t4Z0Q1YXJuR1dNaFd1YVdpSXc2b2V3WkFNYjJjMTJFVjFneTAyZVBQWEVDLVJzTWN4YU9tV1g3Z2xZTl9NcXFoQkpGNnpXUWE5MGtjSVdSajhmbklPbzlDM2FrdjdQekxnZGpzNjNPa0U3ZEstbklGZmRMR2lEUklXUTd2UnhEU1UxNm1tcjVWbkN1cXFyWG1ia080QUVhemN6ZUJN?oc=5"
+    },
+    {
+      "title": "Why Mumbai is India\u2019s Biggest Silver Market and What that Means for Prices - Kotak Neo",
+      "summary": "Why Mumbai is India\u2019s Biggest Silver Market and What that Means for PricesKotak Neo",
       "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2oyMTJkbWxad2lqaERocDB3ZkdMQm9DV3NsTWpmREFiV1hPTjNTbDNyTnktOG04bERHYWxNY2V2bmx0NHR0c2N5M2hYUjVlZXpXYjM2QVFKdXJFTTg2QXFBX0QtREFPZi02R0pUdFdYSGZtN2ZqT1d5UUZqZjNjUU1ZRk9uc2U1RWhWeUkzWjlVX2M4Zy04ZjBBbF9jQkN3Z1l0S2NpNG1RanMzZS1BYUpzSGhRelU4MV9zYTZ0VXZ4NlJI?oc=5"
     },
     {
-      "title": "Gold price remains stable as silver edges up Rs 85 per tola in a week - myRepublica",
-      "summary": "Gold price remains stable as silver edges up Rs 85 per tola in a weekmyRepublica",
-      "time_ago": "8h ago",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakZ3X1RwNU9wcFJORElBb3Z3a1NfM25jUEdBd3BQUDF3aUJvaWRGOWFQdzJBT29fTlFtbnRLSkJ3T255MWZYSTY0NFBKYlJ0WTNlYjV5ZXEyQUVNUnl4d3dxNDNRYUExcG5YdEdteDI1bHpmZ19JbURycnJZamxwdFJ0M2NGWGE2NEFXb1V4U3VSX2hwUGRsNHNUcXlvWnlEV0poUWZvLTdoVkNMeFhrQjRGOG0zVlhBdXBYMWxiR3JMZw?oc=5"
+      "title": "Silver Rate Today in Delhi (29 Nov 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Delhi (29 Nov 2026)Kotak Neo",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
     },
     {
-      "title": "Gold and Silver Add Over $700 Billion in Market Value as Gold Surpasses $3,600 - Tekedia",
-      "summary": "Gold and Silver Add Over $700 Billion in Market Value as Gold Surpasses $3,600Tekedia",
-      "time_ago": "9h ago",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlVkb240SG9QdHdiOUZxdW5TekhYcHRNUHVJODhkQWdvNHJydDZZa1VXVFhzZTg5ZU94N0kzRU91NXh3a09oWjJhUTB1cmdyczQtWGhha25JZi00Q2M4N1U3VzdGTlhtZ0hpZE5vTWcyX3ZxODRtOUZ2V3NldDQxbkRiQWRKYkgtdjZyM0N0dXMxRnBtajhodE5rT2w5bjlLZGc?oc=5"
-    },
-    {
-      "title": "Silver Rate Today in Chennai (28 Nov 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Chennai (28 Nov 2026)Kotak Neo",
-      "time_ago": "10h ago",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FNkVWOTh5SFZ2dHhYTWszdEtmQVAydUhrRzE5c1RHRUdROWNSM0RLcHB0b0dWcU1FbHRZR1lGWUhBalNxOVV2SDJENjJYSVV2TnBSaHdhNC15cXNOQnAydWdiYXRuamRYVERBU3VZVjJPYVpyaWc?oc=5"
-    },
-    {
-      "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views - Livemint",
-      "summary": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert viewsLivemint",
+      "title": "Gold and silver prices rise on global markets - Az\u0259rtac",
+      "summary": "Gold and silver prices rise on global marketsAz\u0259rtac",
       "time_ago": "12h ago",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTGpCc2lvMzkzcWxEbG1nN21aSkZQLU1IVDU5QjdoNTZrUjN0OUZwN2hkSGlzdUlIZkRya3RDWXVseDNzckRNdkJLbzdIdWU0dDdSTDFSLUZDcXlJV09ERFdZT1BhaEQ1VHJOODVxNWFadzFkTk5HM1BNRE4xMzFGLVl5S19vSkJDMFFqb2pvUGZCNUtCNDlFd0dRSUktV0dRVUEyNGhqc1BnV2NscTQtWFJCM3poZFpzeXppcDkwMDJiWmR4RHVVNlh1SFF2WHR3TjdMZ2ctSXZ4a1ZZVGFFYzVWckhYbVAzbU0zSXN6eXFPUDY2RnlQQkRkYXFvUWNNTW1yd2VMZU42Tmd1TUHSAZMCQVVfeXFMTmxma3NtNUU4Q2VVZmdKOUhyNUpLVFNCaHV6U2dEQmtKc25rT2pvOV96aTlDWlg5dHZPVlZfcENVWGh2YzdjSWpXZVJZcXFaOVJQaW9EMlVYNVpNZFhSWm5IYUlmc0t6QW1OSmJ1aUNkWE9scFpnc24wTG5NZGh6a3B3a2RjcWNpSFBONE5fa3U5bVJLRjVkWVptZ09wbDZacVJUNHBRRmxHOVlnWGZFcEl0SjlGMTNEZEU3UFNaemFSaXM3TGxFZzZrcExQdmR5Yjd0aXhEdG5wd3UxVnlDeU9oYWEwQl9uZWRRWUZYZVdqWlU2bHBra0xpMWs3YVNhVlhwR1ROVTgtOThCNDN3aU45TWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU054VU85bVNjeTM3Y2YtZVhuSTBtamFQVVdlZFFtbE1LLVJLZVBPOVl2bUYzTFpLcWJDTW50bE41SjE0YVJ6UlQ2dHdtQk1WVXJ4X3V0VFY2Nlp2UktUUGxvQTBDcl84NjlId1hQNHlBbTQ0WmVMY292SFhTMmZobFZORzZ5S0pD?oc=5"
+    },
+    {
+      "title": "Gold and silver prices surge in New York commodity trading - AzerNews",
+      "summary": "Gold and silver prices surge in New York commodity tradingAzerNews",
+      "time_ago": "12h ago",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyUTFfaW5YYTc4V1VnYmhzRDgzX3lCR3c0OEdxQXNVTVpldFR0VDAwWXphNG01Q1JKZWl4UzNqcHd6NDZYekY1bWswbVV3OFdCTDZmUEdvWQ?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "104.01",
-      "change": "+0.19%",
+      "value": "104.03",
+      "change": "+0.22%",
       "direction": "up"
     },
     {
@@ -1527,13 +1533,13 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "84.2",
+      "value": "83.9",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "41",
+      "value": "43",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1554,7 +1560,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-14.09%",
+      "value": "-11.81%",
       "change": "",
       "direction": "down"
     }
