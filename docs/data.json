@@ -1,15 +1,19 @@
 {
-  "updated_at": "2026-11-29T09:49:52Z",
+  "updated_at": "2026-11-29T18:29:37Z",
   "price": {
-    "value": 43.23,
-    "change": 0.0,
-    "change_pct": 0.0,
-    "as_of": "4:49 AM ET"
+    "value": 43.7,
+    "change": 0.47,
+    "change_pct": 1.09,
+    "as_of": "1:29 PM ET"
   },
   "intraday": [
     {
       "t": "04:49",
       "p": 43.23
+    },
+    {
+      "t": "13:29",
+      "p": 43.7
     }
   ],
   "history": {
@@ -1558,7 +1562,16 @@
   "intraday_date": "2026-11-29",
   "intraday_chart": {
     "date": "2026-11-29",
-    "source": null,
-    "points": []
+    "source": "spot_snapshots",
+    "points": [
+      {
+        "t": "04:49",
+        "pct": 0.0
+      },
+      {
+        "t": "13:29",
+        "pct": 1.087
+      }
+    ]
   }
 }
