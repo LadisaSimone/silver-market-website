@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:13:58Z",
+  "updated_at": "2026-12-02T11:55:21Z",
   "price": {
     "value": 43.23,
     "change": 0.07,
@@ -15,10 +15,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-11-27",
-        "close": 43.322425
-      },
-      {
         "date": "2026-11-28",
         "close": 43.23
       },
@@ -32,14 +28,14 @@
       },
       {
         "date": "2026-12-01",
-        "close": 43.233708
+        "close": 43.616625
+      },
+      {
+        "date": "2026-12-02",
+        "close": 43.187548
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-02",
-        "close": 50.520854
-      },
       {
         "date": "2026-11-03",
         "close": 49.754538
@@ -154,14 +150,14 @@
       },
       {
         "date": "2026-12-01",
-        "close": 43.233708
+        "close": 43.616625
+      },
+      {
+        "date": "2026-12-02",
+        "close": 43.187548
       }
     ],
     "3M": [
-      {
-        "date": "2026-09-28",
-        "close": 61.568004
-      },
       {
         "date": "2026-09-29",
         "close": 61.077003
@@ -416,14 +412,14 @@
       },
       {
         "date": "2026-12-01",
-        "close": 43.233708
+        "close": 43.616625
+      },
+      {
+        "date": "2026-12-02",
+        "close": 43.187548
       }
     ],
     "1Y": [
-      {
-        "date": "2026-03-25",
-        "close": 72.824635
-      },
       {
         "date": "2026-03-26",
         "close": 69.267339
@@ -1426,106 +1422,116 @@
       },
       {
         "date": "2026-12-01",
-        "close": 43.233708
+        "close": 43.616625
+      },
+      {
+        "date": "2026-12-02",
+        "close": 43.187548
       }
     ]
   },
   "outlook": {
-    "score": 4,
+    "score": 3,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US bond yields (4.92%) and a strengthening dollar (DXY +22 bps) create a structural headwind for silver valuations, despite constructive sentiment around UBS's $65 upside target and recovery momentum at hand. The Gold/Silver ratio at 83.4",
-    "watch": "",
+    "summary": "Rising US bond yields (now 5.05%, up 13 basis points) and elevated dollar strength are suppressing silver demand despite intraday gains. Silver's structural undervaluation versus gold at an 83.4 ratio and neutral technical positioning offer limited near-term offset.",
+    "watch": "US 10Y yield direction and Fed rate expectations; a meaningful decline in yields or dovish policy signals could reverse today's bearish momentum.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Elevated Real Rate Headwind",
+      "label": "Elevated Us Treasury Yields",
       "status": "risk",
       "icon": "bank",
-      "reason": "US10Y at 4.92% (+22bps DXY) persists as structural opportunity-cost headwind; UBS $65 target explicitly tied to Fed rate-hike cycle peak, implying current levels remain restrictive."
+      "reason": "US 10Y spiked +13bps to 5.05% on strong jobs data, directly raising silver's real carrying cost and suppressing investor demand."
     },
     {
-      "label": "Gold/Silver Ratio Undervaluation Signal",
+      "label": "Persistent Dollar Strength",
+      "status": "risk",
+      "icon": "bank",
+      "reason": "DXY flat but holding elevated +0.02%, signaling mildly bearish pressure on USD-denominated commodities despite today's modest move."
+    },
+    {
+      "label": "Silver Undervaluation Vs Gold",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Ratio at 83.4, +18.4 above historical average, is a quantitative valuation signal suggesting silver is relatively cheap vs. gold; contradicts bearish macro but lacks flow confirmation."
-    },
-    {
-      "label": "Bullish Analyst Repricing",
-      "status": "supportive",
-      "icon": "people",
-      "reason": "UBS raises $65 target (48% upside) and multiple news sources report recovery momentum and positive signals; sentiment constructive but not yet reflected in price action."
+      "reason": "Gold/Silver ratio at 83.4, +18.4 above historical average, suggests structural undervaluation but quantitative signal lacks confirmatory volume or positioning data."
     },
     {
       "label": "Technical Setup",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 41 is neutral (not oversold); -17.2% from 30d high shows weakness but no reversal signal yet; mixed setup."
+      "reason": "RSI 41.5 is neutral-to-slightly-oversold but not actionable; -17.2% drawdown from 30d high shows weakness without confirmed reversal support."
+    },
+    {
+      "label": "News Sentiment",
+      "status": "risk",
+      "icon": "people",
+      "reason": "News is mixed: some outlets report silver strength (+2.06%), while others highlight persistent rate pressure and cautious buyer sentiment; conflicting signals across geographies."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of confirmatory evidence."
+      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of confirmatory positioning evidence."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No sector-specific or industrial demand signals present in market data or news today; score reflects neutral baseline."
+      "reason": "No industrial or sector-specific signals provided in market data or news; score reflects lack of demand indicators."
     }
   ],
   "stories": [
     {
-      "title": "Gold, silver prices today, 1 Dec Tuesday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others - Livemint",
-      "summary": "Gold, silver prices today, 1 Dec Tuesday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and othersLivemint",
-      "time_ago": "12m ago",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPazZfUjZLa3NON1lGMDExMlcyMTAwY1pIN092VTZQZE1yczBFc3N3UUpQZ0hrTzl2OVVwMVpTWTQwVkR4bVdHMlBxMFdZeFBKdE1ZQ3N1Y1V2NjBFMVFYNnRadGx3b3BQYS1TSHh2WnFLX2RhZlh1Q1hHb1B3M21SMTdWRFNNSWZXbWNReUd1ZDB4aVViYk9IVzV4SXl0ZzA5dy1BRi0tT1hHaktHT0pqMHBTbEd1TlREcktiRDVfWHAwUHFWRXBvZGRDOXd1Zy1hUjBvTWRWNTg0VFVqaVpxNDRaRTI2YTBTNDJuMjdmSmgteGRqRHcyamY1Sm1tRWFDVG9nbDVQSlHSAY4CQVVfeXFMTms2SmR5SzJZejUyNlgwalMzd0pNbkZza1lMWk9mTk1FTF85clpCY2F2Vy14V3g3enktU0RCbWFBbFpLY0tjQVJoOFBWcHBveW1BMGFSR0R0MGdzS0UtT2FmNE9hRHlha3FxaGxaY1FuT0VkTU9qRmZFQnJDbUt4WTdXQ0EyM2xYbmYxMnppRkJnZncxMm10cDJTc3NGZDF0M3R0TmpZUENqcFZybTVhNk5BMVRyVDNJREZfdzdRZFFTdDVNQmEyYXptbEE3TTBBSFRsLVVoZGFOcndkVzlZSm5YVG5BY2MtWFcyeDhFM2UzTEhIWjNHRGN6NkpsY3MwTERzT2hxYmpJUVN1S3d3?oc=5"
+      "title": "Silver Price Today: Silver Rises 2.06% on December 02, 2026 - USA Today",
+      "summary": "Silver Price Today: Silver Rises 2.06% on December 02, 2026USA Today",
+      "time_ago": "43m ago",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXpQTGVWLUtCeC1Gem1SaU12Z1RYTUltUWVZbzVpcFFCaFpiQUdLSjNGd3ctSm96QnZENlNfMWhmLWRlUFRIV1plNi1nYURZXzJ1VlEtNVMyelhMRGZLekszNTNOdEVHM1BoS0RrR2VndXdZOXhDN3ZYYng2WjJKWm9NWndTM2NVcUVpQ0R4d2Z6a3g1Q2tJOWlONVB5Z2RoemZGWHFR?oc=5"
     },
     {
-      "title": "Silver Price Forecast: XAG/USD stalls rejection slide from $45.00 amid mixed setup - www.tmgm.com",
-      "summary": "Silver Price Forecast: XAG/USD stalls rejection slide from $45.00 amid mixed setupwww.tmgm.com",
-      "time_ago": "38m ago",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZXlZbExfcUR2QlpVd0cyeklsU09kUER3N3BPeXR3b25nbmFPTUVpRDJ5UGkwRmRDcUszeU9SRjZvOFk4N19VX0Y2Y0xDZkM5SEhfS1kwQnRrSkJheUNsc0VOWDF6amlLcXFJRHNfblZ0Sy10eWZXU3JWZk8tZ3gwdEFKZ0xHb09DYUVCdE1jcjZpUHFyanI5cEUwQXlwT1NzSzRoczVfazhnNFA3MldwdUJHRVk2Si1xRnRHRWlwWVJ0VkxEOGp3MDVQWXdZanB2Mk9uZXpQNVU5LXRVZkE?oc=5"
+      "title": "Silver Rate Today in Delhi (02 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Delhi (02 Dec 2026)Kotak Neo",
+      "time_ago": "1h ago",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
     },
     {
-      "title": "Gold and silver price today, December 1: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other cities - Moneycontrol.com",
-      "summary": "Gold and silver price today, December 1: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other citiesMoneycontrol.com",
-      "time_ago": "49m ago",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVlFkMnRvLUFJZW1JUER4NXg5VFQ5UXhKaW9jMXJXMlg0SUZUMXVQaXJXTEgtZWI2N21vZERIRlpCV2cxYVVubjRoeUREcHYwa2w4UnUtYUxOQ014bjVyMXJaQU9Ec2dkcFNyeTk4bGlfN09URmFqbXRvRFhKc1Fxa1FSS3NnMEtNNXphbXBhUV9WLW9YUEp0TVJ3TzhZcHpwUW5ZX2h2bmo3NzRvYk5kMzA3Wm1CdU1CM29Ka1FiQXMyMGVyU1ZUQmxuOGRSTXVSSE5WblVIWER0b0l6dGFGY1o4Wlk2YlM0VU16cHhVNHJDN2xVOWF2LXVSRFlHSllwNmU0bXdPNHNiMy03amc?oc=5"
+      "title": "Silver Price Forecast: XAG/USD remains stalled around $44.00 amid higher US yields - www.tmgm.com",
+      "summary": "Silver Price Forecast: XAG/USD remains stalled around $44.00 amid higher US yieldswww.tmgm.com",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObzlVTnRWQm96YUkzUVlCRXdJWFRTa3VVSzlPWFZ3ZkxuOFpwM044eTRyNUZrdG92VGJZb01oekdkYk1meXBUQTBRaWx1NlM4SFFwNFNwUHYyMGdha1VZUldtN0ktUmdYU19YUkVwLU5takFvOEMwdm02ajV5OWlvWU1fOHVxb01jNVQwNzFQcE5vQ0NuRzVjMjZDbTU3U05EZnBtenlxQ3AtN1RPV3RSdVZLYkFoc0taRmlBNnphVUFwZEVWVWVFNVJsVGpTQURIR09yMnBuV2dialE0RC0tUXln?oc=5"
     },
     {
-      "title": "Silver Price Forecast: XAG/USD decline pauses after rejection at $45.00 as signals remain mixed - www.tmgm.com",
-      "summary": "Silver Price Forecast: XAG/USD decline pauses after rejection at $45.00 as signals remain mixedwww.tmgm.com",
-      "time_ago": "56m ago",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcnllZmxnd0UzN0J4WlhMdGtyZ1VkWm5RVU9xeDFPbUFYcVN4Tmw0XzFFYUNNcklCaWxudi1GalVUaC1UWng1YXh0VlJJQnZ6NGE0ZmFkNXFlclpOZmlYVjJueDJSZmI5TXlBU2JWRUhyeUVsYjBsaTNWSnlKZ29Tek5WekhoTTlhaDBGc3JmclViZV9xdUxiVkh2NlNzNjBDWUZXMTFKbEk0Qlkwd1M2emdEZmxWQkhfbHB2UG1ORTA1WnpYazZDelZSVkNDN3BtUW9NQVp1OXFFTkNpZGF4Z1p3?oc=5"
+      "title": "Silver price today: Silver rises, according to FXStreet data - www.tmgm.com",
+      "summary": "Silver price today: Silver rises, according to FXStreet datawww.tmgm.com",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOckpiNHFfSGIzSFFUM0JMMVJfemRKaGtFYVAxdnlIakVXREVsQ1FfaDh6WndaVUZUTC1MYUlUUlVLaml1eVg3R1BTZEk2dkg0QUpLRWpSbEpIQktMTEtvd2dZODFSb2ZDTEVlQTRzVW0tTkFrZmN1VUktSVE3eGRzOXVMVjVTWlJzRnQxMGZjdmV1Z0RDeXJWalg0c2ZyR0xHOXJmY0dNRUF1SUNla0J5YmRab3R2RlBkbGxIZjJXWGo1cTNTQ1E?oc=5"
     },
     {
-      "title": "Silver price today, December 1, 2026: Silver maintains its recovery momentum. - Vietnam.vn",
-      "summary": "Silver price today, December 1, 2026: Silver maintains its recovery momentum.Vietnam.vn",
-      "time_ago": "5h ago",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5la3FkZHBESm1qcDdHUFB5bFpuN240bjRXX09rTGZRYWhzTWMzWmliZldOclZaaGNwdkp3WUJyaGJTMng1ZWRZMU44dDZzMjZYMVZ2V1ExV3hvcmRzSEIyWEJ5SUFHMGVINXdNZHVMMXNLdDhGbEZTNnd0UVRldw?oc=5"
+      "title": "Gold, Silver Prices Rise in Futures Trade on Firm Global Trends - Deccan Chronicle",
+      "summary": "Gold, Silver Prices Rise in Futures Trade on Firm Global TrendsDeccan Chronicle",
+      "time_ago": "4h ago",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkk2c0ZMUHFwT1RHallfUVUwWmZZUms0NjRIVGREQmZtdHprajYxcEpZZnF6RUt4NnZ1VDhNMTk2SUZLdE9FNFVDR2tCbGlyVXV0UDB5dU1fUVdGUS0xZVcyTE5nR0wxczJFX3FzWFJDXzlTcGFDVzN4QkFxQjRZd0lIWlVGdjlYUXJWUWZZUG9sclQ1NGNvVjd3dzNULW5PS3liQ1BzRThGNFhBdUVRZTk0ZDgzMTdmVEV2Z2pR0gHDAUFVX3lxTE1NbmxTMWNVdm04WFg0Mk0xLTFRQVIwc3ZRUUh4ekNOT0JqTXZEMU9FMjI3RXdMelkwM2tBLWdUSHhlbDZ3Tm9SdWQyQjdPRjlNN0dKSS02aWtmb253QWhBOTkyZWlNeFUtMnhZVnIwVEdFbXlXWmJJcHNRS3NRWWx2NFBGUGtIM1R0aEdJV0lWaFdhTGhNZjRSS1pwcmM4MW1SWmFfOWw5WEtCOXBxeXlmSzJtajJCMktGcEFoLUhyaEJHYw?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "104.33",
-      "change": "+0.22%",
+      "value": "104.69",
+      "change": "+0.02%",
       "direction": "up"
     },
     {
       "label": "US 10Y Yield",
-      "value": "4.92%",
-      "change": "-0.01",
-      "direction": "down"
+      "value": "5.05%",
+      "change": "+0.13",
+      "direction": "up"
     },
     {
       "label": "Real Yield",
-      "value": "2.79%",
-      "change": "+0.06",
-      "direction": "up"
+      "value": "2.78%",
+      "change": "-0.01",
+      "direction": "down"
     },
     {
       "label": "Gold/Silver",
@@ -1535,7 +1541,7 @@
     },
     {
       "label": "RSI (14)",
-      "value": "41",
+      "value": "42",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1549,14 +1555,14 @@
     },
     {
       "label": "ETF Holdings",
-      "value": "503.5M oz",
+      "value": "504.9M oz",
       "change": "",
       "direction": "up",
       "note": "SLV"
     },
     {
       "label": "1M % Change",
-      "value": "-14.42%",
+      "value": "-13.20%",
       "change": "",
       "direction": "down"
     }
