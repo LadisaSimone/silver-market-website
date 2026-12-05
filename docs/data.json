@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:03:47Z",
+  "updated_at": "2026-12-05T21:23:59Z",
   "price": {
     "value": 46.35,
     "change": 0.0,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-11-30",
-        "close": 43.866597
-      },
-      {
         "date": "2026-12-01",
         "close": 43.616625
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-04",
-        "close": 44.788921
+        "close": 44.946901
+      },
+      {
+        "date": "2026-12-05",
+        "close": 46.3535
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-05",
-        "close": 52.665606
-      },
       {
         "date": "2026-11-06",
         "close": 51.984646
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-04",
-        "close": 44.788921
+        "close": 44.946901
+      },
+      {
+        "date": "2026-12-05",
+        "close": 46.3535
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-01",
-        "close": 60.983267
-      },
       {
         "date": "2026-10-02",
         "close": 60.91904
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-04",
-        "close": 44.788921
+        "close": 44.946901
+      },
+      {
+        "date": "2026-12-05",
+        "close": 46.3535
       }
     ],
     "1Y": [
-      {
-        "date": "2026-03-28",
-        "close": 69.874
-      },
       {
         "date": "2026-03-29",
         "close": 69.777973
@@ -1430,93 +1426,97 @@
       },
       {
         "date": "2026-12-04",
-        "close": 44.788921
+        "close": 44.946901
+      },
+      {
+        "date": "2026-12-05",
+        "close": 46.3535
       }
     ]
   },
   "outlook": {
-    "score": 6,
-    "label": "Moderately Bullish",
-    "sentiment": "bullish",
-    "summary": "Falling US bond yields and weakening dollar are reducing silver's carrying cost and creating opportunity-cost advantage, while the gold/silver ratio at +17.5 above historical mean flags relative undervaluation. Technical indicators remain neutral and industrial demand signals are absent, limiting conviction in the rally's durability.",
-    "watch": "US 10-year yields and Fed policy commentary; a reacceleration above 5.10% would undermine the macro tailwind supporting today's bullish setup.",
+    "score": 5,
+    "label": "Neutral",
+    "sentiment": "neutral",
+    "summary": "Falling bond yields and a weaker dollar are providing macro support for silver, but weak solar demand and bearish sentiment are holding the metal flat despite gold's 2.32% advance. The 81.6 gold-silver ratio signals undervaluation that may eventually attract mean-reversion traders, but today's demand pressure and lack of bullish conviction are offsetting those tailwinds.",
+    "watch": "US 10Y yields below 5.00% and confirmation of Fed rate-cut expectations would strengthen the macro case; conversely, solar demand reacceleration or industrial fabrication data would signal demand stabilization.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Falling Yields Support Valuations",
+      "label": "Yield & Currency Tailwinds",
       "status": "supportive",
       "icon": "bank",
-      "reason": "US10Y down 5bps to 5.02% removes cost-of-carry headwind; combined with DXY weakness (-14bps), macro backdrop strongly favors precious metals."
+      "reason": "US 10Y yields down 5bps to 5.02% and DXY weakened 17bps provide quantitative macro support; both are independent bullish signals for silver."
     },
     {
-      "label": "Silver-Gold Ratio Undervaluation",
+      "label": "Silver Undervaluation Vs Gold",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Gold/Silver ratio at 82.5 is +17.5 above historical average, signaling silver undervalued relative to gold; quantitative ratio analysis confirms relative value opportunity."
+      "reason": "Gold/silver ratio at 81.6 is 16.6 above historical average, explicitly flagged as SILVER UNDERVALUED signal; quantitative mean-reversion setup."
     },
     {
-      "label": "Sentiment Shift To Safe-Haven Demand",
-      "status": "supportive",
+      "label": "Sentiment Headwinds From Demand Weakness",
+      "status": "risk",
       "icon": "people",
-      "reason": "Multiple news sources report crypto selloff fueling precious-metals rally, Perth Mint volume surge, and bulls testing resistance\u2014news-driven sentiment support with volume confirmation."
+      "reason": "Multiple news sources report silver falling, weak solar demand pressure, and bulls struggling to stabilize; negative tone outweighs gold rally narrative."
     },
     {
       "label": "Technical Setup",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI at 44.2 is neutral (not oversold); silver -12.8% vs 30d high shows pullback, but no confirmed support bounce yet\u2014mixed picture."
+      "reason": "RSI at 51 is neutral midpoint; silver is 12.5% below 30-day high but no oversold condition or confirmed support bounce present."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only. Score reflects absence of confirmed institutional positioning signals."
+      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of confirmatory evidence."
     },
     {
       "label": "Industrial Demand",
       "status": "risk",
       "icon": "industry",
-      "reason": "Single mention of 'weaker solar demand' as a headwind; no other industrial end-use data. Scarce evidence limits conviction."
+      "reason": "Single reference to weaker solar demand pressure in one forecast article; insufficient evidence to establish demand trend."
     }
   ],
   "stories": [
     {
-      "title": "Silver Rate Today in Uttar Pradesh (05 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Uttar Pradesh (05 Dec 2026)Kotak Neo",
-      "time_ago": "2h ago",
+      "title": "Silver Rate Today in Uttar Pradesh (06 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Uttar Pradesh (06 Dec 2026)Kotak Neo",
+      "time_ago": "1h ago",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
     },
     {
-      "title": "Silver Price Today on December 04, 2026 - USA Today",
-      "summary": "Silver Price Today on December 04, 2026USA Today",
-      "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2JkSjR0VVNyUU9henc2enlMMkpSSG16M3FMRjViOF9vR0dfU2FQaDdMcEVBbUpBa1NiV29rR1cxeldGV2JrNk5JQy12bW1xUmVBVXRRQ3phZDVlQWEzWmRsUVcza0NmY1lDdEhBR0cteGhJZnlDZ1JOMHNrRXQ4WWpHbkxoYlF4YW84bFVTZ1lSYU1qeTh6SWJJUElkVW9fTXNaN2dR?oc=5"
-    },
-    {
-      "title": "Silver Price Forecast: Bulls challenge 21-day SMA as selling pressure eases - www.tmgm.com",
-      "summary": "Silver Price Forecast: Bulls challenge 21-day SMA as selling pressure easeswww.tmgm.com",
+      "title": "Silver Rate Today in Delhi (05 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Delhi (05 Dec 2026)Kotak Neo",
       "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTBnWUY2bEZIdWo5U182eEZxN09oeGpGd2dtYUNvUHdibjFZdWp6UEp2UTRDTkNxbXlaUEwzUnRtd2Rja01CeDJTQ1oxTXBFbXRZMVcyYWd2Qjh6cmw3SnhCUVgtQ0puQVFoSkNHTFl1RExEQUtkZ0pzbE5SRWx4RmM1V3dMTV8yNUxzOWdQU3JnSzJQaGU0RTBEekVhUXZPY1RqQy1ucHp4N2tRcWJzck5HQWRsajdybER4SnpPcTl3Qk9TVkNjRGh2WHd3S0RaUVhPSFJZbnY5dms?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
     },
     {
-      "title": "Price volatility boosts Perth Mint gold, silver sales in November - Mining.com",
-      "summary": "Price volatility boosts Perth Mint gold, silver sales in NovemberMining.com",
-      "time_ago": "6h ago",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2RwcHh3OTczYUZkRmpWNUxqbkZaQVRhTWZvUkVfcVlhVHpmUDRPT1hMWVhXU3FZdUZ3aU1MNUZaRFJLQkFFSVk5Zl8wWUoxRFVjTVhpN1Z1VHVDNVZyT1BiNE9YejVVSnhWVkxSQ0RlMDJwaUhfbmM5bW9fTWlRVkhkdl9xWU9sSkZ5ekVsWVhRcWtDZ1NV?oc=5"
-    },
-    {
-      "title": "Silver Rate Today in Chennai (04 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Chennai (04 Dec 2026)Kotak Neo",
-      "time_ago": "6h ago",
+      "title": "Silver Rate Today in Chennai (05 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Chennai (05 Dec 2026)Kotak Neo",
+      "time_ago": "8h ago",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FNkVWOTh5SFZ2dHhYTWszdEtmQVAydUhrRzE5c1RHRUdROWNSM0RLcHB0b0dWcU1FbHRZR1lGWUhBalNxOVV2SDJENjJYSVV2TnBSaHdhNC15cXNOQnAydWdiYXRuamRYVERBU3VZVjJPYVpyaWc?oc=5"
+    },
+    {
+      "title": "Gold prices rise, while silver prices fall on commodity markets - Apa.az",
+      "summary": "Gold prices rise, while silver prices fall on commodity marketsApa.az",
+      "time_ago": "14h ago",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVPWWFvbVN1b0RKeDRPOVFlV1VvcnIxdGlvTlc0Zk5rdVlyRHJGTzE2c2NjTjA4QTk4M2k2bDNuZnZyZjNndVVzcS1KS0stZkprZGk2RGw0OGZ5dTVQaWtYMG1hbzNfanp6SjNOdEI5a0lsWGRHVmdSMl9nWVpRdk90Rkdpb2QtTV9HV2REQ3c3bW0wdFJiNWxB?oc=5"
+    },
+    {
+      "title": "Gold, silver prices today, 5 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi - Livemint",
+      "summary": "Gold, silver prices today, 5 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, DelhiLivemint",
+      "time_ago": "16h ago",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbnRqa0FybkZhWDJxYUd5RXRxVVZ6LW14S29YVURZU0oya3B3SEJsYWxPcm1UX1N0cjcxdm1MdzNRb0pMSDRUUmxsa0lSTU4tOW56X2ptLU9YNGJYRll4cm1mNGM5WndkeUNYLXJsQUlab2dDNk0yUnJlLXNXS09RQnlCWDR3dHFORkdSUW85bmhSQTgwRTRrUm43eWpPbGF3X29RdEo3dnNxTTBySk5WZnhQLTZLakpaRE8yT2J4RXlvbUhMbHdGMm0waDV0ZDNVZHh0OHhKVllkTjJvOXJsaWpWbkh0dEl0Q3RTamFfUlg4eEpw0gH6AUFVX3lxTE1XTmlwU2E1WDdncm5nMkUxSDVqTjNfelNDM2JfcVljZWZWeUl0eWZ5WkNEeEU2ckFvRFVzWGJlSVQyVnZmaDNfZVpfWjRtMFhVM3ZVWHFZd1h0VVlqdlZxVGtfTDZWVExtMTJWOWtKRTNGZUE3dDJZUXpfdzBVMDNqbDloZENvS3hSR0VfSEtkQ19yNmR1bkNuUWpCbnhXdGIwYXJVX1FtalhfZXZKZ1o2a29QSjhLa2xSY2psT0kwRVZXU0NWSXQwUG5EZ2ltMnBoWGJXV3dBYzdIUi1yNnh1YlV1MW1SaFVCVXlxT3FpVGVvZngwb3U4YWc?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "104.93",
-      "change": "-0.14%",
+      "value": "104.90",
+      "change": "-0.17%",
       "direction": "down"
     },
     {
@@ -1533,15 +1533,15 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "82.5",
+      "value": "81.6",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "44",
+      "value": "51",
       "change": "",
-      "direction": "down",
+      "direction": "up",
       "note": "Neutral"
     },
     {
@@ -1553,14 +1553,14 @@
     },
     {
       "label": "ETF Holdings",
-      "value": "501.6M oz",
+      "value": "499.8M oz",
       "change": "",
       "direction": "up",
       "note": "SLV"
     },
     {
       "label": "1M % Change",
-      "value": "-14.96%",
+      "value": "-10.83%",
       "change": "",
       "direction": "down"
     }
