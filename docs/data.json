@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:44:03Z",
+  "updated_at": "2026-12-09T00:13:37Z",
   "price": {
     "value": 45.08,
     "change": -0.31,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-04",
-        "close": 44.946901
-      },
-      {
         "date": "2026-12-05",
         "close": 46.3535
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-08",
-        "close": 45.572454
+        "close": 45.455848
+      },
+      {
+        "date": "2026-12-09",
+        "close": 44.88156
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-09",
-        "close": 52.981594
-      },
       {
         "date": "2026-11-10",
         "close": 52.402979
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-08",
-        "close": 45.572454
+        "close": 45.455848
+      },
+      {
+        "date": "2026-12-09",
+        "close": 44.88156
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-05",
-        "close": 61.384797
-      },
       {
         "date": "2026-10-06",
         "close": 61.231971
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-08",
-        "close": 45.572454
+        "close": 45.455848
+      },
+      {
+        "date": "2026-12-09",
+        "close": 44.88156
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-01",
-        "close": 75.071928
-      },
       {
         "date": "2026-04-02",
         "close": 72.223571
@@ -1430,7 +1426,11 @@
       },
       {
         "date": "2026-12-08",
-        "close": 45.572454
+        "close": 45.455848
+      },
+      {
+        "date": "2026-12-09",
+        "close": 44.88156
       }
     ]
   },
@@ -1438,108 +1438,108 @@
     "score": 4,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US bond yields at 5.00% and expectations of further Fed rate hikes are suppressing silver valuations despite the metal's relative undervaluation versus gold at an 82.9 ratio. Silver's oversold technicals and negative sentiment reversals offer limited upside against persistent macro headwinds.",
-    "watch": "Fed rate decision and forward guidance; a material decline in US 10Y yields or dovish policy signal would materially improve silver's setup.",
+    "summary": "Elevated US bond yields at 5.00% and persistent Fed rate-hike expectations are anchoring silver despite a quantitatively attractive 84.1 gold/silver ratio signaling undervaluation. Silver's technical consolidation at $44.60 support offers limited near-term upside until a material shift in Fed policy expectations materializes.",
+    "watch": "US 10Y yields and Fed commentary for any dovish pivot that could unlock the ratio's mean-reversion potential.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Elevated Fed Rate-Hike Expectations and Real Yields",
+      "label": "Elevated Fed Rate Risk Headwind",
       "status": "risk",
       "icon": "bank",
-      "reason": "US 10Y at 5.00% paired with active Fed-decision news (12+ articles reference rate-hike expectations as headwind); quantitative yield data + multi-source news agreement = High confidence macro bearish driver."
+      "reason": "US 10Y yield at 5.00% and multiple news sources citing Fed-decision uncertainty and rate-hike expectations create sustained headwind for non-yielding silver; DXY mildly supportive (-1bps) but macro risk dominates."
     },
     {
-      "label": "Bearish Sentiment Reversal Ahead of Fed Decision",
-      "status": "risk",
-      "icon": "people",
-      "reason": "News tone shifted from recovery narratives (Dec 7 AM) to bearish control (Dec 7 PM/Dec 8 AM); 10+ sources cite bears regaining control, rally stalling, reversal; news-only consensus qualifies as Medium confidence."
-    },
-    {
-      "label": "Silver Undervaluation vs. Gold Offset by Macro Headwinds",
+      "label": "Gold/Silver Ratio Undervaluation Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Gold/Silver ratio at 82.9 (+17.9 vs historical avg) signals relative undervaluation; however, elevated real yields suppress silver's absolute appeal, limiting upside despite favorable ratio mean reversion."
+      "reason": "Ratio at 84.1, +19.1 above historical average, quantitatively flags silver as undervalued versus gold; however, lacks supporting news commentary or COT positioning confirmation to elevate confidence."
     },
     {
-      "label": "Technical Setup",
+      "label": "Consolidation and Neutral Technicals",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI at 43.2 is mid-range neutral (neither oversold nor overbought); -13.4% drawdown from 30d high shows recent weakness but insufficient for a mean-reversion bullish setup; mixed picture warrants neutral score."
+      "reason": "RSI at 40.5 (mid-range, non-oversold), price at $44.91 with identified $44.60 support, and multiple forecasters citing range-bound conditions indicate equilibrium rather than momentum; no breakout directional signal present."
+    },
+    {
+      "label": "News Sentiment",
+      "status": "neutral",
+      "icon": "people",
+      "reason": "News predominantly focused on Fed-decision awaits and range-bound forecasting; mixed directional signals (some rallies noted, others expect fade); market cautiously positioned without clear bullish or bearish conviction."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV actual-flow data available; volume proxy only; confidence capped at Medium; absence of confirmatory flow signals prevents a supportive score."
+      "reason": "No direct SLV flow data available; volume proxy only. Score reflects absence of independent confirmation regarding institutional positioning and cannot support conviction in either direction."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No industrial-demand signals provided in market data or news; no sector-specific catalysts mentioned; score reflects neutral baseline in absence of evidence."
+      "reason": "No industrial sector-specific signals, demand forecasts, or supply-chain news provided; score reflects data gap and cannot differentiate industrial appetite from macroeconomic factors."
     }
   ],
   "stories": [
     {
-      "title": "Silver Price Forecast: XAG/USD rises to near $46.00 despite Fed rate hike expectations - www.tmgm.com",
-      "summary": "Silver Price Forecast: XAG/USD rises to near $46.00 despite Fed rate hike expectationswww.tmgm.com",
-      "time_ago": "24m ago",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbG5IX2RWWXRBU1lZcjlqbzdDb0EzRTQtazFIM3pUNmhRT0UwckRFdm0yS3czQVk1RVVBT0ZFYnI1YjA5NkxXdk9xdGlYcnFWdWNGR2hEQUUyTDNKR2N3d1lRdGJSV0NTNm9NQlk5eVNQdVY2ZWwwSnZxaE54dEJVYS0wSkFqQ2FpeHJ0aFBwMzhySUhGSzg4MGVTcGlhMEVHUGtzNkphbGI4ekpUNUJhLWlYRE9Gc3ZrZ2FmckZKellkakZobEVoTmRPUjRpTDQ3YjE0WjJEZ3pGNXNRVHgyZ25nOA?oc=5"
-    },
-    {
-      "title": "Near $46.00: XAG/USD Advances Despite Fed Rate Hike Expectations | Silver Price Forecast - www.tmgm.com",
-      "summary": "Near $46.00: XAG/USD Advances Despite Fed Rate Hike Expectations | Silver Price Forecastwww.tmgm.com",
-      "time_ago": "26m ago",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSDhnZ1ZHUzBWYmxMNGRPaGFGMjNfQkItbkFzeWZjTVVRYVd1alZCcFM3VnY0Y2NOVU53TUFmSWt2aWo4eXdvWnlESFRQeEhyUk9DeDdkVVp4c3Y2dnBjTHFTOG9MTHM5MGV0T3Mtd3V5U3RiWG9YbHYtcUtEM1djbUktMnFQVHVWRThlUDBNd3hOY3dEdko1UVZ4LUNJa3JOYXJiUXpkeE16YlN2aVkxUkxneGdoSXFFYkVBS2tTOVV6dW9MaVIyRjJ0Yll6LUxQTEpVUDY5SHR4ZWNnVWx4OEM3X0U?oc=5"
-    },
-    {
-      "title": "Silver price fluctuation 8.12: Turning down, investors follow the Fed's move - Laodong.vn",
-      "summary": "Silver price fluctuation 8.12: Turning down, investors follow the Fed's moveLaodong.vn",
+      "title": "Silver price today, December 9, 2026: Market cautiously awaits signals from the Fed. - Vietnam.vn",
+      "summary": "Silver price today, December 9, 2026: Market cautiously awaits signals from the Fed.Vietnam.vn",
       "time_ago": "37m ago",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGlTQ1FWcU5TdUVWY05lQTd4QUo2UEdRZGdQbWtMNGlnbG8wUk1POFh6MG9YeDN5aEJLaW9FQlU3OXJFeFdKWDkyeGcxRGxRbHdVTkxTalB6bmVJRXJyblQ4Mmt5RHpxTzl0UFNyd3d3VXZHclhyZHU5UDhIWnVzYVg5UUpqdzVCY1RDTlN6TmY2eHU5TnhEMUxYeTlhTm5fa2NSV00tWFZiMVhwWEFFazBvcVVUeTAyY2JVd1Zqak5jdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0ZYd0xDQzJ6eFJVU1pudGZwWlFxc3U3RGZBZVM0eWpUeWszdWtjQmxieUpTdUR5LVpJSEVwdHZVRHdqazNselJnWG14UW9MSWN2dUdNQ1I1TVVzbzdpVEtyMHJPTFM5aG5hSHNnX2hGaEMwUkJ2d01wTG9BWWZSUmIyb05adjg3TjdlcUZxclJWWTlVd2VrNA?oc=5"
     },
     {
-      "title": "Silver Price Forecast: Rally Stalls Ahead of Fed Decision - FXEmpire",
-      "summary": "Silver Price Forecast: Rally Stalls Ahead of Fed DecisionFXEmpire",
-      "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDFYb20wak91aUlWdGxkTWVNSV9jRGFWWTFYQVVxeUxURXhwLWxrbHVlUUg2TXQxODFCbnRQSy1KTDJRRHdhd245ZXpsbmZ2X3R3WWxKN1RkY0FOOU5WbExBT0pJMEJPX0RzWjVMUjNBTmtYTUxRQTQ1VnFzM096U0Q0N2V2aTZTcFBMUmIzRW5IY3d0UG9CNlBoTHVpenk2ZkNVeXoxcmhiNGc?oc=5"
+      "title": "Silver Rate Today in Delhi (09 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Delhi (09 Dec 2026)Kotak Neo",
+      "time_ago": "3h ago",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
     },
     {
-      "title": "Silver price today, December 8, 2026: Silver reverses direction and falls. - Vietnam.vn",
-      "summary": "Silver price today, December 8, 2026: Silver reverses direction and falls.Vietnam.vn",
+      "title": "$44.60 support in focus: Silver Price Forecast as XAG stays rangebound - www.tmgm.com",
+      "summary": "$44.60 support in focus: Silver Price Forecast as XAG stays rangeboundwww.tmgm.com",
       "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQSzRVdTlqemFaM01FTDBxdXNjeWxXT3BiQ3R4N0JvTy1VNTRZaG90X0hMNW9EakZUb1hnRXp5S1NUa3FtU3FwTmxiSmJzcjVwV3I2RW9kRzlrWWpCY1JSaGhpZTJkRGNoTXJia3ZNRDNKV2hLNDdIMVZR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZjhELW5zdVZxS1kxeER5XzBlZERMRTJhc0lndEpaYUNKNXFRRkxtUWxFdG40MmlOOTA3bm0tUy1YcXhYakc2bHJQbXFSdXJoZTRpQVFDbjR2akVKSVJ5U0p5SFF3anQ5cmxqMWo1ZElybWIzUXR3LU1WOERDQW0xMFdjY01VUWptdEtXZEpwby1Hck42Qzl4TWthNHUwZHF3V3k1U3g3aHdRSEcxWWItcUY4ZkdVSjZULUpnRUhwZkt2bG02?oc=5"
+    },
+    {
+      "title": "Silver Price Forecast: XAG holds range as $44.60 support lurks - www.tmgm.com",
+      "summary": "Silver Price Forecast: XAG holds range as $44.60 support lurkswww.tmgm.com",
+      "time_ago": "4h ago",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGVFdlpCQzdIVnltZDI0VXhVeFN3bkY5TWpzRVdDNDAtNERGeXJtaE1ZOUpFaEI0SERyUkg0aWpTNDRPTjN5VlZEVXNJS0t1QTljS1FVV2R0aG1vMURJb1Nwdlo4RnZYTXVObDhHV2pVc3ZyRWE3dVJLb2I1YnhodmZpN3hjd0hTZjhHY0swZVQxV2tnWW1TSkhZVEV5WDNTdC1ZMTJFb3VDM29DU0xXTXFFRlJMMGFvcDljMGZBbjQ5MDYyRGM0?oc=5"
+    },
+    {
+      "title": "Silver Price Forecast: Can XAG maintain its range with support at $44.60? - www.tmgm.com",
+      "summary": "Silver Price Forecast: Can XAG maintain its range with support at $44.60?www.tmgm.com",
+      "time_ago": "4h ago",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZlZVTGU5aWs4SG40V2VNcWVEQnZYREFVSlltUnJOZ1ROYkhkVTlXaGFJeUNlaTczV090NHJvcTNsdTJub21YN2daRkJORlFnVzI1cHlMM3JnTHozZV83X2hjN2RZUnhrUGZGdkgwMk0yWk43aXZyUEc5QUZjSDZPM0F6b09JUENmWU9fRUpBeVBsOGFBcll3ZFpFQXFZb1FJdnl5aG9FSVZrdmRYVVNjcGVUOVJRNDZBNWs0MF9JWVFGSXl4bzJj?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "104.71",
-      "change": "-0.31%",
+      "value": "104.75",
+      "change": "-0.01%",
       "direction": "down"
     },
     {
       "label": "US 10Y Yield",
       "value": "5.00%",
-      "change": "-0.02",
-      "direction": "down"
+      "change": "+0.00",
+      "direction": "up"
     },
     {
       "label": "Real Yield",
-      "value": "2.90%",
-      "change": "-0.05",
+      "value": "2.89%",
+      "change": "-0.01",
       "direction": "down"
     },
     {
       "label": "Gold/Silver",
-      "value": "82.9",
+      "value": "84.1",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "43",
+      "value": "40",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1553,14 +1553,14 @@
     },
     {
       "label": "ETF Holdings",
-      "value": "498.9M oz",
+      "value": "500.2M oz",
       "change": "",
       "direction": "up",
       "note": "SLV"
     },
     {
       "label": "1M % Change",
-      "value": "-13.98%",
+      "value": "-14.35%",
       "change": "",
       "direction": "down"
     }
