@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:00:45Z",
+  "updated_at": "2026-12-13T05:19:26Z",
   "price": {
     "value": 43.85,
     "change": 0.0,
@@ -15,10 +15,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-08",
-        "close": 45.455848
-      },
-      {
         "date": "2026-12-09",
         "close": 45.588872
       },
@@ -32,14 +28,14 @@
       },
       {
         "date": "2026-12-12",
-        "close": 43.848023
+        "close": 43.846231
+      },
+      {
+        "date": "2026-12-13",
+        "close": 43.8455
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-13",
-        "close": 49.65714
-      },
       {
         "date": "2026-11-14",
         "close": 48.65008
@@ -154,14 +150,14 @@
       },
       {
         "date": "2026-12-12",
-        "close": 43.848023
+        "close": 43.846231
+      },
+      {
+        "date": "2026-12-13",
+        "close": 43.8455
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-09",
-        "close": 60.627162
-      },
       {
         "date": "2026-10-10",
         "close": 60.949
@@ -416,14 +412,14 @@
       },
       {
         "date": "2026-12-12",
-        "close": 43.848023
+        "close": 43.846231
+      },
+      {
+        "date": "2026-12-13",
+        "close": 43.8455
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-05",
-        "close": 73.058828
-      },
       {
         "date": "2026-04-06",
         "close": 72.828124
@@ -1426,93 +1422,97 @@
       },
       {
         "date": "2026-12-12",
-        "close": 43.848023
+        "close": 43.846231
+      },
+      {
+        "date": "2026-12-13",
+        "close": 43.8455
       }
     ]
   },
   "outlook": {
-    "score": 4,
-    "label": "Moderately Bearish",
-    "sentiment": "bearish",
-    "summary": "Hawkish Federal Reserve policy and elevated US bond yields at 4.88% remain the primary structural headwind restraining silver despite tactical dollar and yield weakness. A quantitative undervaluation relative to gold (ratio at 85.4 versus 65 historical average) offers some offset, but insufficient to overcome macro headwinds at current Fed pricing.",
-    "watch": "Federal Reserve commentary and US 10-year yield moves below 4.75% would signal material shift in silver's near-term constraints.",
+    "score": 5,
+    "label": "Neutral",
+    "sentiment": "neutral",
+    "summary": "Falling US yields and a weaker dollar provide near-term support for silver, but persistent selling pressure across major consumer markets is offsetting these macro tailwinds. The extreme 85.4 gold/silver ratio suggests structural undervaluation, though technical indicators lack oversold signals to confirm a reversal.",
+    "watch": "US 10Y yields and India/Vietnam demand signals; a move below $40 would signal technical breakdown.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Hawkish Fed Headwind",
-      "status": "risk",
+      "label": "Currency Tailwind & Yield Decline",
+      "status": "supportive",
       "icon": "bank",
-      "reason": "US 10Y at 4.88% with hawkish Fed outlook and DXY still near 21-month highs persist as primary drag on silver risk-on appetite despite small daily yield decline."
+      "reason": "DXY -13bps and US10Y -5bps both create supportive macro environment; two independent quantitative signals confirm dovish backdrop."
     },
     {
-      "label": "Gold/Silver Ratio Undervaluation Signal",
+      "label": "Gold-Silver Ratio Extreme Dislocation",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Ratio of 85.4 trades +20.4 above historical average, quantitatively signaling silver is undervalued relative to gold, providing technical mean-reversion upside potential."
+      "reason": "Ratio at 85.4, +20.4 above historical average, signals silver severely undervalued vs gold; quantitative signal supported by valuation thesis."
     },
     {
-      "label": "Technical Rebound From Weakness",
-      "status": "neutral",
+      "label": "Persistent Selling Pressure & Weakness",
+      "status": "risk",
       "icon": "people",
-      "reason": "News reports recovery and rebound activity (Dec 11 +1.96% move) but confidence is split by simultaneous warnings of deep decline risk and $40 support focus."
+      "reason": "Multiple news sources report selling pressure, falling prices, and silver weakness; bearish tone confirmed across Indian, Vietnam, and Western outlets."
     },
     {
       "label": "Technical Setup",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 38.8 is neutral (not oversold), price down 11.7% from 30d high shows weakness, but no confirmed support break or reversal pattern; mixed technical picture warrants neutral score."
+      "reason": "RSI 39.7 is neutral (not oversold <30), silver down 9.9% from 30d high shows weakness, but no confirmed reversal signal present yet."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only; ETF driver confidence capped at Medium per data availability rules."
+      "reason": "No direct SLV flow data available; volume proxy only limits confidence; directional signals cannot be quantified."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No industrial demand signals, sector-specific news, or manufacturing data provided; score reflects absence of supportive or bearish demand evidence."
+      "reason": "No sector-specific or industrial demand signals in market data or news; category relies on absence of evidence rather than evidence."
     }
   ],
   "stories": [
     {
-      "title": "Silver Rate Today in Uttar Pradesh (12 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Uttar Pradesh (12 Dec 2026)Kotak Neo",
+      "title": "Gold And Silver Rates Today: Check Gold Prices In Chennai, Bengaluru; City-Wise Cost in Tamil Nadu, Karnataka, Andhra & Kerala - NDTV Profit",
+      "summary": "Gold And Silver Rates Today: Check Gold Prices In Chennai, Bengaluru; City-Wise Cost in Tamil Nadu, Karnataka, Andhra & KeralaNDTV Profit",
       "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlhNSUpGdk53cGUyMWtPOE1wUG9MUlB0TS03emkyaGRyV2tBRm5GV29WUVpqNzg3cDR6eDNjRW9QVFQtVmJ6ck1WQUJsRDdwSERDOE96OVpjMHotRFAwRUFvNERQTU1HVE9wTXFlTk5YaGs5N2JWVjhDeGJPQ1lxMF9TNXdCV0xnZy1hQ0hnUDBkSGpyWVhCaWg4Q29aODljcG9uZTVtM2xJSThrLXc3SjRTSjdOLWJMVnVsSnlvVVFuNDJkeVlEZ29OYURDTkMzOUxQQ3poOFYyN2c0VmxGR2E1LURTTHcxSHNMYmRLNEdQdUE2ZXfSAf4BQVVfeXFMTTBfM1J2cFFzZUtGNEFZTThqbG9KRDBMYzZJd2JjeW5ldGNJb1F4OVprZFVmSDllSzdPVkZ3SUZ2T1ZDU2RVeXg3dEM4eFEwam16dXJQaEszUktTSkZNTXZ0QXlPOTJ4MkhTWFI0VlNZeW9ybXBFYlhyLVJoNFFsV1BRN0lhY2NSY184WVpORWFLSkxUWHg5NUdGbDF0MW1Bd1Q1OUJ4T1hVcXpXam8tODV3OFU3Um1aMlJnU09HLUdTYzFDZ2NMMTY5Qkd6d1BpTHBVSGp6NXpFS1otSlcyMUdIQzlNVDltVXZMR3dpN0ppaExNU2tlbnM3UEVTWkE?oc=5"
     },
     {
-      "title": "Silver price fluctuations 12.12: Increasing again but still facing the risk of deep decline - Laodong.vn",
-      "summary": "Silver price fluctuations 12.12: Increasing again but still facing the risk of deep declineLaodong.vn",
+      "title": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
+      "summary": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and KolkataLivemint",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYVRxWXhocDJ0cnBJcnlpMUJCeDZ1SkJaOWhPUER5M08tcGkya3ZsUEJ4aE5tUDlCc1Z0Zlp2ajJxVzQ1emJwdDJXWE5jZkh3bXEzLWVDT3JWczNVZFhGVDRqYWF5SVNYd2tYZGM2cnBtX3RJcDR3WmN3WDViNzA4YlhpQ3ZiLVF2V2NLd1VrWkRSLVlqWXlrN1NQNXFXek84ZW9famUtV0V0ZkFLdm95ZHo1cHBaUWlDSmNZcENMQjhScG54eUExQ21JQU9jcWFwZXZVOWhUM0QzekRTZFNXdEFqVkJ2YzVmalRzek5nN1Q2ZFU?oc=5"
+    },
+    {
+      "title": "Silver Rate Today in Delhi (13 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Delhi (13 Dec 2026)Kotak Neo",
       "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHVqUG1JRHh4d3NsdmZiY1NFTXdOSEc0YXBEYUhOR1lCUEhDcTMySkVQMnVsMjBRVkc1dFBHMkhYM2FvaGs4a2p6UG9hTzI5dGo5MW9EaEFpOFE1akkwNU1hRlE0eko1LWxKZnlJOVY0cm1nbHlnZ25OVnpCQWd1cmUxZWtPR0s2djJRN1pBaXZiN21mT1hVcExueTltVUJ0MFhvVE5UVmFRaVZUOFIxR3BaVUk4VUliV2dTaQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
     },
     {
-      "title": "Silver Weekly Price Forecast: $40 Support in Focus After a Rebound Fades - FXEmpire",
-      "summary": "Silver Weekly Price Forecast: $40 Support in Focus After a Rebound FadesFXEmpire",
+      "title": "Gold Silver Rate Today, December 13: Check 18K, 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Hyderabad, Kolkata, Bengaluru - NDTV Profit",
+      "summary": "Gold Silver Rate Today, December 13: Check 18K, 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Hyderabad, Kolkata, BengaluruNDTV Profit",
       "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTN6OGVzeVBqNjZ3WnlLaDRnNTZVZkh4eGJwNGlXMERtRDlRSXJiczNYaHkzbFJRbVo5WWVuNVcxaWgxRTBpREZtZGgyLWxYbjI4bmZRbEtJempkekgwdkttQXJCOERzQzlIbnY2cGdXZFdxOWlWOU10eTY2ekt5VEVqalZfc0JWTF9iQUxfdnFIWlFVRG9jc1RVWXVfRW9XQUg3ei12ZXF2a0RhNkpuczB2YlVUV09tN3VDYk9R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPckVSRkxkQ3JWTjlLQTJLVlFRZlltYkJiWk1nTXRYYm53NXNsdlBtUmxTTkNxTDZOVzl5Nnh6Q1V4akl4cFNXeHlJaHNtNUFYMUU0c3gwNC04dkRJU3l6SjJzOWY2bnNKUGJRVl9XVVBPUi1VWVlyenI2Q2wzcXhybzVuMHZMNV9wTkltdnFYM0NYSHpjcTNzcVgzUzl5S0lTcVFjcTVuOVIyRzBBbnIwSjExRmpJaHdYZEFWSDB5UTF4cXdmR2tKYkVsX2QzMnlWMC1Wa0FmMTI3QWVJR3lrMjJZTUgwODZTVmk2MVJFbXdTUdIB-gFBVV95cUxPMDFaaFA2TTI4WjdhN19ORWNzSFFfaWEzdmdGVkFheU5NLXZHNktMcGxEek9ldXdfb2p0bGo0c3BjeUhIcl9Gbm1WWVZLQUt5d3JrZXFsSmxvTmdhdmxZMzR6bEw5VFVjYVJOWlYzZFhvWTNfWEMxVDFjZGNTZVR1Y05iZ1ozR1JGNU1lTTBhNk1HNlpxUlVXZWRMVjRIMWMwazdUN1hDbHN3cm9BWjhOek55eFdKbFItWGEyMVlXYkNhQWxneVdrQ0VNZTR4Q0h6b09kWDRzUnlvbEw0QnBna25OSllwS0xpN2gwQjZhM1p2c0VyYlZOQ29n?oc=5"
     },
     {
-      "title": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
-      "summary": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and KolkataLivemint",
-      "time_ago": "5h ago",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPU0dRS0pKb0ZtZk0ydlhQYkNFdXlwWWNEUVV0XzBJZl9vazdGWTVLc1pqOEVlWE5sRkV4bldQZUpqcktGbGxXMmhKU3NJNjJ1R3ZaTnN5SFFnelRVMGE4bHAwcmdkN1JPMDEzRk9qWTFSamd0XzhHWlBTN0R0LWxFbUQ1UlZVcHI1YjhvbW0tR2pnNFVsN3pULWxTeVBqb2xURVlQUG9PNlg5WC04a2FWWFRqMDZ5ZDFuUDJwWTBRdFlCdnN3VjZjYmwtbFBreXk2VXh6R2otUG51eGNTYm04OE1OQWFMLVo4R21ZUnVXNkl4UTNZTUM0MlplSFhYV1Y2QnZOWURwQUcxZ9IBjwJBVV95cUxPSy1MbV9YUG9oN0V4RjhzVU8yeU5Cd2Qyc0x4R1VfWm4yQjE4a2VjVVRDZzFpQTZoaUpSYXlfZTZlQTVLeFZGRHZwdEFiZkFHaVJqQktMc3p5VnB1QXVxc05JdFFPZTBLNndTSVlScEpWemdaWDRNQ290SXppeEVFTkE4NWJMVlFjdG9SU1B0dmktclpKUFFvS19obldkSVFHRkVQblVtd3g1SlFGYVhuR1RtN25IMkRQSmJ3YkxOaG5XZ21feFRlU2Zyb1JhajNORkhHRHFHRkFlNl9GT2tJQW5qMHhMdzhXcUFORVhIS1YtSjA5eTZiX1VUcFlGT3N5dTYzb0lpUTNXWDJ3Q3dv?oc=5"
-    },
-    {
-      "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns \u2013 Kitco PM Report - Kitco",
-      "summary": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns \u2013 Kitco PM ReportKitco",
-      "time_ago": "8h ago",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnh5a0tVeDhVQTVTTkx1TFl4SkZBMnRxQ2gyeVNLTDBOUVB3dEFiWEZQMDljZVNjQTBkeHFMQUlsSGJDUHExd05pdHEwN3kyRHZocUhZTkZMeFE0cndUVTdpalR1cXB2d3RJaFlXYWJIMHlWc0lwQVRlZDEtdkNGVWY5cmpxUW9QMjdXME16TlQybk55QTNYZ2VEeHBUR01lZ084QTVNY0dZUWZsMXJISk1HdW9tR1U?oc=5"
+      "title": "Silver price today, December 13, 2026: Silver faces significant pressure. - Vietnam.vn",
+      "summary": "Silver price today, December 13, 2026: Silver faces significant pressure.Vietnam.vn",
+      "time_ago": "4h ago",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2JjNFU5VUpJUFhxV185YXJpYmZTcnJob2tNV0lZbFZjUmJ0RjlsRm1JeEp0QzlGSkhIU2dKdG1PakozZWNGSXV1d3FMSnRVbHF6V1loWHFMY2w2UGdNcmx2emJLTmJ2SUhFZ3NpUE13bVFDZjZ3YU9mYjA2Z0NvZ05BUQ?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "105.51",
-      "change": "-0.12%",
+      "value": "105.49",
+      "change": "-0.13%",
       "direction": "down"
     },
     {
@@ -1535,7 +1535,7 @@
     },
     {
       "label": "RSI (14)",
-      "value": "39",
+      "value": "40",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1556,7 +1556,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-11.70%",
+      "value": "-9.88%",
       "change": "",
       "direction": "down"
     }
