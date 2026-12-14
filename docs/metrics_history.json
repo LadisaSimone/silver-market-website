@@ -5430,5 +5430,61 @@
         "direction": "down"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "metrics": [
+      {
+        "label": "DXY (USD)",
+        "value": "105.48",
+        "change": "-0.01%",
+        "direction": "down"
+      },
+      {
+        "label": "US 10Y Yield",
+        "value": "4.88%",
+        "change": "-0.05",
+        "direction": "down"
+      },
+      {
+        "label": "Real Yield",
+        "value": "\u2014",
+        "change": "",
+        "direction": "up"
+      },
+      {
+        "label": "Gold/Silver",
+        "value": "86.0",
+        "change": "",
+        "direction": "up"
+      },
+      {
+        "label": "RSI (14)",
+        "value": "39",
+        "change": "",
+        "direction": "down",
+        "note": "Neutral"
+      },
+      {
+        "label": "COT Net-Long",
+        "value": "12,627",
+        "change": "-1,900",
+        "direction": "down",
+        "note": "Weekly (CFTC)"
+      },
+      {
+        "label": "ETF Holdings",
+        "value": "496.4M oz",
+        "change": "",
+        "direction": "up",
+        "note": "SLV"
+      },
+      {
+        "label": "1M % Change",
+        "value": "-10.28%",
+        "change": "",
+        "direction": "down"
+      }
+    ]
   }
 ]

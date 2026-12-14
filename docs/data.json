@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:53:11Z",
+  "updated_at": "2026-12-14T04:30:17Z",
   "price": {
     "value": 43.85,
     "change": 0.0,
@@ -19,12 +19,8 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-09",
-        "close": 45.588872
-      },
-      {
         "date": "2026-12-10",
-        "close": 44.714613
+        "close": 44.939165
       },
       {
         "date": "2026-12-11",
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-13",
-        "close": 43.8455
+        "close": 43.849451
+      },
+      {
+        "date": "2026-12-14",
+        "close": 43.654712
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-14",
-        "close": 48.65008
-      },
       {
         "date": "2026-11-15",
         "close": 48.654884
@@ -146,7 +142,7 @@
       },
       {
         "date": "2026-12-10",
-        "close": 44.714613
+        "close": 44.939165
       },
       {
         "date": "2026-12-11",
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-13",
-        "close": 43.8455
+        "close": 43.849451
+      },
+      {
+        "date": "2026-12-14",
+        "close": 43.654712
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-10",
-        "close": 60.949
-      },
       {
         "date": "2026-10-11",
         "close": 60.958662
@@ -408,7 +404,7 @@
       },
       {
         "date": "2026-12-10",
-        "close": 44.714613
+        "close": 44.939165
       },
       {
         "date": "2026-12-11",
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-13",
-        "close": 43.8455
+        "close": 43.849451
+      },
+      {
+        "date": "2026-12-14",
+        "close": 43.654712
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-06",
-        "close": 72.828124
-      },
       {
         "date": "2026-04-07",
         "close": 72.631086
@@ -1418,7 +1414,7 @@
       },
       {
         "date": "2026-12-10",
-        "close": 44.714613
+        "close": 44.939165
       },
       {
         "date": "2026-12-11",
@@ -1430,93 +1426,97 @@
       },
       {
         "date": "2026-12-13",
-        "close": 43.8455
+        "close": 43.849451
+      },
+      {
+        "date": "2026-12-14",
+        "close": 43.654712
       }
     ]
   },
   "outlook": {
-    "score": 5,
-    "label": "Neutral",
-    "sentiment": "neutral",
-    "summary": "Falling US yields and a weaker dollar provide near-term support for silver, but persistent selling pressure across major consumer markets is offsetting these macro tailwinds. The extreme 85.4 gold/silver ratio suggests structural undervaluation, though technical indicators lack oversold signals to confirm a reversal.",
-    "watch": "US 10Y yields and India/Vietnam demand signals; a move below $40 would signal technical breakdown.",
+    "score": 4,
+    "label": "Moderately Bearish",
+    "sentiment": "bearish",
+    "summary": "Elevated US 10-year yields at 4.88% and hawkish Fed expectations are suppressing silver below $43.50 despite oversold technical conditions offering modest bounce potential. RSI near 38.6 and an 11% drawdown create mechanical mean-reversion support, but macro headwinds appear insufficient to spark a sustained recovery without Fed commentary softening.",
+    "watch": "US 10-year yield direction and Fed communications; a 10\u201315 basis point decline would improve silver's near-term setup materially.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Currency Tailwind & Yield Decline",
-      "status": "supportive",
+      "label": "Hawkish Fed Outlook & Elevated Yields",
+      "status": "risk",
       "icon": "bank",
-      "reason": "DXY -13bps and US10Y -5bps both create supportive macro environment; two independent quantitative signals confirm dovish backdrop."
+      "reason": "US 10Y at 4.88% with hawkish Fed rate expectations; multiple news sources cite Fed outlook as primary headwind depressing silver below $43.50."
     },
     {
-      "label": "Gold-Silver Ratio Extreme Dislocation",
+      "label": "Oversold Technical Setup & Mean-Reversion Potential",
+      "status": "supportive",
+      "icon": "trend",
+      "reason": "RSI 38.6 (oversold) and -11% drawdown from 30d high create quantitative setup for bounce; technicals provide lone bullish counterweight to macro bearishness."
+    },
+    {
+      "label": "Silver Undervaluation Vs Gold",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Ratio at 85.4, +20.4 above historical average, signals silver severely undervalued vs gold; quantitative signal supported by valuation thesis."
+      "reason": "Gold/Silver ratio 86.0 is +21 above historical average, signaling silver undervalued relative to gold; valuation signal supported by quantitative data but lacks news confirmation."
     },
     {
-      "label": "Persistent Selling Pressure & Weakness",
+      "label": "News Sentiment",
       "status": "risk",
       "icon": "people",
-      "reason": "Multiple news sources report selling pressure, falling prices, and silver weakness; bearish tone confirmed across Indian, Vietnam, and Western outlets."
-    },
-    {
-      "label": "Technical Setup",
-      "status": "neutral",
-      "icon": "trend",
-      "reason": "RSI 39.7 is neutral (not oversold <30), silver down 9.9% from 30d high shows weakness, but no confirmed reversal signal present yet."
+      "reason": "Dominant narrative emphasizes hawkish Fed and strong dollar pressures; multiple sources cite weakness and downside risk; no bullish counterargument in news flow."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only limits confidence; directional signals cannot be quantified."
+      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of confirmatory evidence either direction."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No sector-specific or industrial demand signals in market data or news; category relies on absence of evidence rather than evidence."
+      "reason": "No sector-specific or industrial demand signals provided in market data or news; score reflects lack of evidence, not weakness."
     }
   ],
   "stories": [
     {
-      "title": "Gold And Silver Rates Today: Check Gold Prices In Chennai, Bengaluru; City-Wise Cost in Tamil Nadu, Karnataka, Andhra & Kerala - NDTV Profit",
-      "summary": "Gold And Silver Rates Today: Check Gold Prices In Chennai, Bengaluru; City-Wise Cost in Tamil Nadu, Karnataka, Andhra & KeralaNDTV Profit",
-      "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlhNSUpGdk53cGUyMWtPOE1wUG9MUlB0TS03emkyaGRyV2tBRm5GV29WUVpqNzg3cDR6eDNjRW9QVFQtVmJ6ck1WQUJsRDdwSERDOE96OVpjMHotRFAwRUFvNERQTU1HVE9wTXFlTk5YaGs5N2JWVjhDeGJPQ1lxMF9TNXdCV0xnZy1hQ0hnUDBkSGpyWVhCaWg4Q29aODljcG9uZTVtM2xJSThrLXc3SjRTSjdOLWJMVnVsSnlvVVFuNDJkeVlEZ29OYURDTkMzOUxQQ3poOFYyN2c0VmxGR2E1LURTTHcxSHNMYmRLNEdQdUE2ZXfSAf4BQVVfeXFMTTBfM1J2cFFzZUtGNEFZTThqbG9KRDBMYzZJd2JjeW5ldGNJb1F4OVprZFVmSDllSzdPVkZ3SUZ2T1ZDU2RVeXg3dEM4eFEwam16dXJQaEszUktTSkZNTXZ0QXlPOTJ4MkhTWFI0VlNZeW9ybXBFYlhyLVJoNFFsV1BRN0lhY2NSY184WVpORWFLSkxUWHg5NUdGbDF0MW1Bd1Q1OUJ4T1hVcXpXam8tODV3OFU3Um1aMlJnU09HLUdTYzFDZ2NMMTY5Qkd6d1BpTHBVSGp6NXpFS1otSlcyMUdIQzlNVDltVXZMR3dpN0ppaExNU2tlbnM3UEVTWkE?oc=5"
+      "title": "Silver Price Forecast: XAG/USD slips below $43.50 amid hawkish Fed outlook - www.tmgm.com",
+      "summary": "Silver Price Forecast: XAG/USD slips below $43.50 amid hawkish Fed outlookwww.tmgm.com",
+      "time_ago": "14m ago",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2h5WWpxT3A1bVE3VEViclpockJvMFVNWUJFR044MC1Kb3ZKNEdISlFNMGFMQ1BBeFRVZE1nQzB5NjBiM2FYTlJzc1NSSFZDQ0o4bmxuM2o1Q0RjUXBlR0xrTUJJNnhxajZyVUF5YzQ1S2FaZzRjb1JzY3U3OG5nUkZPcUM3cFhpRU1ZeFhKanhZdThCZG9YME5teEtJVVpwNTNTRUM2WGV1bnZDX1loYnh6NllGV1hnRl92dDJoMGhjMGpmVnR1MGdlcHlUM0IyNWdkZmZGTQ?oc=5"
     },
     {
-      "title": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
-      "summary": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and KolkataLivemint",
-      "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYVRxWXhocDJ0cnBJcnlpMUJCeDZ1SkJaOWhPUER5M08tcGkya3ZsUEJ4aE5tUDlCc1Z0Zlp2ajJxVzQ1emJwdDJXWE5jZkh3bXEzLWVDT3JWczNVZFhGVDRqYWF5SVNYd2tYZGM2cnBtX3RJcDR3WmN3WDViNzA4YlhpQ3ZiLVF2V2NLd1VrWkRSLVlqWXlrN1NQNXFXek84ZW9famUtV0V0ZkFLdm95ZHo1cHBaUWlDSmNZcENMQjhScG54eUExQ21JQU9jcWFwZXZVOWhUM0QzekRTZFNXdEFqVkJ2YzVmalRzek5nN1Q2ZFU?oc=5"
+      "title": "Below $43.50: Silver price forecast as hawkish Fed outlook weighs on XAG/USD - www.tmgm.com",
+      "summary": "Below $43.50: Silver price forecast as hawkish Fed outlook weighs on XAG/USDwww.tmgm.com",
+      "time_ago": "16m ago",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2lRZFVIbC1jM1F3b2sxX0xQb3JTUUQtMkRiZnVwTTYyWF92czVLVE1xUHZOUFZnZHVhQlNCWnNUM2x6WHNOdW4xUHlaaGdNREVkcXNQYTVmWkpfQ2FUa1NXSlFibE9VcGQwZnJVVlFaUm5ndFZtVFVRM2Q2XzFDY2RaNVVZcXdQVC1pWlAwVjR5aktVQ1JpRkE1SFBTeDg3TWU5QTMwMVNnLTF0RGZsWk1Qalh3TTluQU8wcEVsUHRCVS1kRVBIZHFod25BUUhBaE16cA?oc=5"
     },
     {
-      "title": "Silver Rate Today in Delhi (13 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Delhi (13 Dec 2026)Kotak Neo",
+      "title": "Gold Rate Today: Yellow Metal Falls Below Rs 1,27,000, Silver Prices Drop By Rs 1,500; What Should Investors Do? - NDTV Profit",
+      "summary": "Gold Rate Today: Yellow Metal Falls Below Rs 1,27,000, Silver Prices Drop By Rs 1,500; What Should Investors Do?NDTV Profit",
+      "time_ago": "47m ago",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0xvaEhGOEhSZmtVTjJmSklXcjVqNEVERmQzZHNydVh4a3NJRFVnRHlGUzJKMmJBSm5RQ3E2Wm1LcE8xTTNIRXN1UDNQREViVWc5ekVfSmFwczQ4aFZHRWxuY0p2RVk5YUY1UU1IX2R4ZFI2djRnR056WWJBbTl3RHo3NUNnUjNKSmFKcUd0bDVlSUFYWVNlSWxlYmYxWndvc3RDUC16V0hmODdTaC1VMnczTExFVV9fMzA5bF9kSVZoMHNfcTYwbVJ5by1pNzdKeHVEVzZ6VWdNUG96bnhEZTQ0dGJIN1nSAe8BQVVfeXFMT281N0E0TFZ4ZjhEejZyQ1QxM2lkUmJ5ODRRRmh6eE4xWWUwT0xjRENPU054aFVVN2J4cFc4dkRaMnlDUk95S01SZG1VRW9sWVlYSHRseGxrMkpYT0JUQXZPWi1KcVg4WXRBSFRxM0ZKS1FVdk9aQ2hGNWZUZ285ODdkYjZoX3d6VFdTQUI1UTR5V0hzSVpyUmZyZmJlVTl5NVFsWUl3MW1YWF9Jbk1GSHZzX1RLVVFtbDlzVDIwdUN3WkdEbTNmcVlOcDJPR0RaUG9wTXNKWHE4Vm51VTZodFZOY3AwZ3pFeGxFRmNtRlU?oc=5"
+    },
+    {
+      "title": "Gold, silver market tracker, Dec 14: MCX gold, silver prices fall after weak open; CPI inflation data in focus next - Upstox",
+      "summary": "Gold, silver market tracker, Dec 14: MCX gold, silver prices fall after weak open; CPI inflation data in focus nextUpstox",
+      "time_ago": "57m ago",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdUxjeU83d09UWmZTdU5EVkp1X2lBOVhLWHFDOE9sbVowSkxFR1UzcTJFN0lQQzFyenY3Y2hWVE5tR1hxTGpaTFJvOFpwNEF5VzBfazQzdXUxUk0tRF9RZWxWNkNSVjRXbm14SGw0X21BTXJQUzRLWThWRlVVbnRCTUtXeWdhQWl3MFZPMkw4Uld2VnFDaFM2emNVNXl1RXpxUXZoUTNLNjNya09mSmxoY1dPV1F0SnBrelk5WTVOOFM3MGh6VnlyclFYanJ1NVkzbmpNdFJUZVEtMU01dWdBV2Nsa2VOaExpUVpjSWhSZHpYUjF4ZWRXaHQ0YkEwYk9BZTNsaWRjeUxHUGlaLXZFOF81R25GZndSRmVyeC00eENObEZVTTZIckw5bkhZNzA?oc=5"
+    },
+    {
+      "title": "Silver Price Forecast: Strong US Dollar Puts the Rebound at Risk - FXEmpire",
+      "summary": "Silver Price Forecast: Strong US Dollar Puts the Rebound at RiskFXEmpire",
       "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
-    },
-    {
-      "title": "Gold Silver Rate Today, December 13: Check 18K, 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Hyderabad, Kolkata, Bengaluru - NDTV Profit",
-      "summary": "Gold Silver Rate Today, December 13: Check 18K, 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Hyderabad, Kolkata, BengaluruNDTV Profit",
-      "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPckVSRkxkQ3JWTjlLQTJLVlFRZlltYkJiWk1nTXRYYm53NXNsdlBtUmxTTkNxTDZOVzl5Nnh6Q1V4akl4cFNXeHlJaHNtNUFYMUU0c3gwNC04dkRJU3l6SjJzOWY2bnNKUGJRVl9XVVBPUi1VWVlyenI2Q2wzcXhybzVuMHZMNV9wTkltdnFYM0NYSHpjcTNzcVgzUzl5S0lTcVFjcTVuOVIyRzBBbnIwSjExRmpJaHdYZEFWSDB5UTF4cXdmR2tKYkVsX2QzMnlWMC1Wa0FmMTI3QWVJR3lrMjJZTUgwODZTVmk2MVJFbXdTUdIB-gFBVV95cUxPMDFaaFA2TTI4WjdhN19ORWNzSFFfaWEzdmdGVkFheU5NLXZHNktMcGxEek9ldXdfb2p0bGo0c3BjeUhIcl9Gbm1WWVZLQUt5d3JrZXFsSmxvTmdhdmxZMzR6bEw5VFVjYVJOWlYzZFhvWTNfWEMxVDFjZGNTZVR1Y05iZ1ozR1JGNU1lTTBhNk1HNlpxUlVXZWRMVjRIMWMwazdUN1hDbHN3cm9BWjhOek55eFdKbFItWGEyMVlXYkNhQWxneVdrQ0VNZTR4Q0h6b09kWDRzUnlvbEw0QnBna25OSllwS0xpN2gwQjZhM1p2c0VyYlZOQ29n?oc=5"
-    },
-    {
-      "title": "Silver price today, December 13, 2026: Silver faces significant pressure. - Vietnam.vn",
-      "summary": "Silver price today, December 13, 2026: Silver faces significant pressure.Vietnam.vn",
-      "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2JjNFU5VUpJUFhxV185YXJpYmZTcnJob2tNV0lZbFZjUmJ0RjlsRm1JeEp0QzlGSkhIU2dKdG1PakozZWNGSXV1d3FMSnRVbHF6V1loWHFMY2w2UGdNcmx2emJLTmJ2SUhFZ3NpUE13bVFDZjZ3YU9mYjA2Z0NvZ05BUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXNycTF4WS1sN05Iakp2LTB2dFhmcU9SRHdUUzE2dG5BNGY5cEItdFpxZUpTRWxoRGlkd0FGVVZ5RUtuV0hDS0J3MVdCMkc4YldxQmt1YUJxUzV1Q25FY05kSUFmZy1rM1poODFVU3FJX1F3MTNqMHZ5OTc4b01uNS1DNXo2N3I1WUtzNy1Sd2ZMZlFyQ1F0Q2Y4YWFNczdaUXJXUm1EN3dFX1hneUJ4bkxpYUQ?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "105.49",
-      "change": "-0.13%",
+      "value": "105.48",
+      "change": "-0.01%",
       "direction": "down"
     },
     {
@@ -1527,19 +1527,19 @@
     },
     {
       "label": "Real Yield",
-      "value": "2.80%",
-      "change": "-0.01",
-      "direction": "down"
+      "value": "\u2014",
+      "change": "",
+      "direction": "up"
     },
     {
       "label": "Gold/Silver",
-      "value": "85.4",
+      "value": "86.0",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "40",
+      "value": "39",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1560,7 +1560,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-9.88%",
+      "value": "-10.28%",
       "change": "",
       "direction": "down"
     }
