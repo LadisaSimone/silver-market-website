@@ -5548,15 +5548,15 @@
     "metrics": [
       {
         "label": "DXY (USD)",
-        "value": "106.05",
-        "change": "+0.05%",
+        "value": "106.57",
+        "change": "+0.54%",
         "direction": "up"
       },
       {
         "label": "US 10Y Yield",
-        "value": "4.84%",
-        "change": "-0.02",
-        "direction": "down"
+        "value": "4.89%",
+        "change": "+0.06",
+        "direction": "up"
       },
       {
         "label": "Real Yield",
@@ -5566,22 +5566,22 @@
       },
       {
         "label": "Gold/Silver",
-        "value": "87.4",
+        "value": "86.7",
         "change": "",
         "direction": "up"
       },
       {
         "label": "RSI (14)",
-        "value": "36",
+        "value": "35",
         "change": "",
         "direction": "down",
         "note": "Neutral"
       },
       {
         "label": "COT Net-Long",
-        "value": "12,627",
-        "change": "-1,900",
-        "direction": "down",
+        "value": "13,905",
+        "change": "+1,278",
+        "direction": "up",
         "note": "Weekly (CFTC)"
       },
       {
@@ -5593,7 +5593,7 @@
       },
       {
         "label": "1M % Change",
-        "value": "-10.33%",
+        "value": "-11.01%",
         "change": "",
         "direction": "down"
       }

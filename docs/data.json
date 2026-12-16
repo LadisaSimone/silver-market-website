@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:03:04Z",
+  "updated_at": "2026-12-16T21:52:58Z",
   "price": {
     "value": 41.96,
     "change": -0.56,
@@ -32,7 +32,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 42.497769
+        "close": 42.175845
       }
     ],
     "1M": [
@@ -154,7 +154,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 42.497769
+        "close": 42.175845
       }
     ],
     "3M": [
@@ -416,7 +416,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 42.497769
+        "close": 42.175845
       }
     ],
     "1Y": [
@@ -1426,94 +1426,94 @@
       },
       {
         "date": "2026-12-16",
-        "close": 42.497769
+        "close": 42.175845
       }
     ]
   },
   "outlook": {
-    "score": 4,
+    "score": 3,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US bond yields at 4.84% and technical breakdown below the H4 200-moving average continue to pressure silver, with Dec 15's rebound fully reversed. Oversold RSI readings and extreme gold-to-silver ratio suggest potential near-term bounce, but macro headwinds and seller control dominate the near-term outlook.",
-    "watch": "US 10Y yields below 4.80% or a Fed policy pivot signal would be required to shift conviction higher.",
+    "summary": "Rising US bond yields and Fed rate hike expectations are pressuring silver's opportunity cost, while technical oversold conditions offer limited near-term support. Silver's 86.7 gold/silver ratio and -10.4% drawdown suggest a potential bounce, but macro headwinds appear likely to constrain its magnitude.",
+    "watch": "US 10Y yields and Fed commentary in coming sessions; a meaningful decline below 4.80% or dovish policy signal could relieve downside pressure.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Bearish Technical Breakdown Below Key Moving Averages",
-      "status": "supportive",
-      "icon": "trend",
-      "reason": "Silver trading below H4 200-SMA at $42.00 with sellers retaining control; oversold RSI 35.9 provides tactical bounce opportunity but technical structure remains broken and vulnerable."
-    },
-    {
-      "label": "Elevated Real Yields Persist Despite Modest Decline",
+      "label": "Rising US Treasury Yields & Fed Rate Hike Bets",
       "status": "risk",
       "icon": "bank",
-      "reason": "US10Y at 4.84% with DXY +5bps sustains structural headwind for silver despite -2bps daily move; yields remain at elevated multi-month levels constraining precious metals."
+      "reason": "US 10Y +6bps to 4.89% and widespread January Fed rate hike expectations create direct headwind for silver's opportunity cost versus TIPS."
     },
     {
-      "label": "Consensus Seller Control Dominates News Narrative",
+      "label": "Risk-Off Sentiment & Structural Weakness Narrative",
       "status": "risk",
       "icon": "people",
-      "reason": "7+ news sources from Dec 15-16 confirm sellers retain upper hand, prices vulnerable, and moving averages acting as resistance; Dec 15 2.1% rebound fully reversed by Dec 16 -0.48% decline."
+      "reason": "16+ news articles frame silver's -0.16% to -2.00% daily declines as part of broader 2026 metal weakness; $40 support-level focus signals capitulation risk."
+    },
+    {
+      "label": "Oversold Technical Setup & Mean-Reversion Potential",
+      "status": "supportive",
+      "icon": "trend",
+      "reason": "RSI 34.8 and -10.4% drawdown below 30d high create oversold conditions typically favoring technical bounce, despite macro headwinds."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV actual flow data available; volume proxy only. Score reflects absence of confirmed institutional positioning; cannot assess magnitude or conviction of fund flows."
+      "reason": "No direct SLV flow data available; volume proxy only. Score reflects neutral positioning absent institutional flow confirmation."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No industrial sector-specific signals in news or data provided. Score reflects neutral baseline due to complete absence of demand-side evidence."
+      "reason": "No industrial or sector-specific signals provided in market data or news today; score reflects absence of demand-side evidence."
     }
   ],
   "stories": [
     {
-      "title": "Gold and silver prices decline on commodity markets - Apa.az",
-      "summary": "Gold and silver prices decline on commodity marketsApa.az",
-      "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORDBjZTQ4eVc5cmc2WTBFZnF3LWJJSXR1WHBwY0NDUlhyQVhJcjd1Q0o1SU04aEtxQ21aSnlPNnloR29RVVNoYUNJcjd2SVBpbmsydEREX0NrUGtZcjBsTlU4NWFyZEhNV3ltUWcyVEJ1SzhzQ1JkekhxSDFiRU5LUUF1ODJUR2NlLTFfN2YxZnYtTWpkSk9xVFFjaF8?oc=5"
-    },
-    {
-      "title": "Gold, Silver Lose Shine: Yellow Metal Prices Fall By Rs 1,100; White Metal Rates Slump By Rs 3,200 - NDTV Profit",
-      "summary": "Gold, Silver Lose Shine: Yellow Metal Prices Fall By Rs 1,100; White Metal Rates Slump By Rs 3,200NDTV Profit",
+      "title": "Silver Rate Today in Delhi (17 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Delhi (17 Dec 2026)Kotak Neo",
       "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2JyMlNYTEVscE0yMDJsRDByRHZrN18xVmdrai1XZ21maWxjdkJGSUtUSUZHaktKQ18zaHozZlY3dWR3UDVWYkxOMENRVFY5SXk1NUM3bzI5WGhhTG80dzFoRS1kUE5TTTFmOFhEcm5pS3praGU2X0VmV2NjZ05GWkxVdEZfM0NWY2FCMjNubVR4SmpfTU5TX3pxQUdwbzRydlpMRm1LSDF1OWFETXZIRkZmNDhmUHM3b2RGUm9Dem9sVEFyd2ZCenl6Y29CcDJTcVZwbFpB0gHeAUFVX3lxTFBTYWF1OWt5anVCa21mMTlIenMxNllrUWkxMEl2T0I5bDJKOEZDeXVrckN2RWVQTUxtTlBJRXBfTDJQQ2IyMmlfekNTZ0dkRFFJM3pSOFhrelNpV01LZG84Mnc2NUZsNDR6ZkpEd194dmdobzBUcnZoQnZqOTBfRE1rZmFFN2Z4aUFpaWJHN3d3OUYzdW9EQk8wMEVpX19zbm9kZnN4WUFuVjlfNGtpNWRrRUpxYXlrc1dfaHVWSHJlS3F6Yk9KSzNvTDdYUnhaUWQ2ajRFV1lWVkwxYzdTZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
     },
     {
-      "title": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
-      "summary": "Gold, silver prices today, 16 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and KolkataLivemint",
-      "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdlFwNVUtaDktZ0tTMndRVklMTGE4MTF1dVozckI3Q3FRUm50MWx1M0NranBha0hkdWtGLXJMNF9mWXpRWktKa1hfVnVzaXppV0pQRkdpXy10UFBLXzY0RUhCbl9GTkRxZVZlQ09UM3VUVFRET2RBR0FrSDRoZjZkcTFNRUZiTlVUbDc2LWtQVS1XYUUyWWJrcDdBQ1VQU0xGNnNJZEhoNFByZWZscHZLOGFkUEZ6WEZxY1h4QS0tcWlZcU5kWF9ON1lrbmZ2SkM4RG9KMzZmTXBGMGFTbm9IUy04alJJR0g2UVR5Y1FDcXZJN0F2TmFMUjVERkI4TG9aX2tmdngyMjlLQdIBjwJBVV95cUxQTVBhYmtHNWxzck82a1hudEVNbTdMUTBQRFFaaEdEMzM0MHhyZTBvMXVYWGQteEpHNWFJRmNIYnZmMEdRZjhTVEJUbGwyNm9yN083ZUdBUTZBNnk3ai1Ycjh2QTNndS15YkNTd1lzVG9NSjZRMWc4dFM5aEdlYnFHbzlPSVZHV1c5RHRyc1pTRkZFQmx6a3plMjlQaExXRkRNYW1uVm82V3lyVl91Y2VaVHJWUjg3a3lReG11YWJ5ZFNVTXZ2MTk2UW9QR2VpUXpPbHJvZ1J6d1dLV2hzc1RkUVVVVkRTRklHc25OSC14TDZJc2dqQ3BmYXl3dWRZTkVTaXFVVnVveElmQWtLeHJN?oc=5"
+      "title": "Gold Falls As Much As 2.5%, Silver Drops Below $42 On US Rate Hike Bets - Forbes Middle East",
+      "summary": "Gold Falls As Much As 2.5%, Silver Drops Below $42 On US Rate Hike BetsForbes Middle East",
+      "time_ago": "3h ago",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbF9oNFMyTl9MNzlvcUI1TnRBTEVjRDFKUHJZT0N6MEdwekNZZF9UMFR6SlNtckNXRHQtLXRWZkxxdWhDZUd1UFZMb2ZtNEljanotdlhqZVRTUWxQdEU0RXM2RVl1bVJHSFNleFB1cFk5UzRaMEZTWllzVmdYOURNa2lmeC1hV1B4QXZMZV9sNzFaS1VOXzFQamlzalhFM3Z1bzVwYkRDZXltcXJNcG9FUDVTMkM?oc=5"
     },
     {
-      "title": "Silver Price Forecast: XAG/USD looks vulnerable below H4 200-SMA as it retests $42.00 - www.tmgm.com",
-      "summary": "Silver Price Forecast: XAG/USD looks vulnerable below H4 200-SMA as it retests $42.00www.tmgm.com",
+      "title": "Silver Price Today: Silver Falls 2.00% on December 16, 2026 - USA Today",
+      "summary": "Silver Price Today: Silver Falls 2.00% on December 16, 2026USA Today",
       "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUFJsTDV1eTRmWGtGMDlobjY1Tl9xZU9fR0p4YklFeFZUTGFyQ2tTbi1MMXphQ08zWmZkSkZWdmxoM2FUY0tVd3Z4NURBbjVyTVJsWHNUcGV2V2tNbnpMOWdaTkg5QjVPb18tZVJIMTBMaThfV1JVN053LXhHRVdlcGxmcHpKVVhzQ3RkbU1pS0ZiTk02cDVQaDAzYmVUaGctMzZ1ejJEaUVRX2FIdTBYcTlWRWxERHZQeVlyNThBT2FyalMxVzdkWGtLdmFYQ2FwbGlCVm5qNkQ1UzZpaUVZRU5YeHpTdXhNVlE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1pvc1FIVzlkNk91VjUyNjA5a3BoM1l6cVlnWjZCOEE2aW1Jc3RwLXNJbG0yd3pkeVBzYlpaelV4bGo5a2NTTnhHMFkyZWhjX21kT3daYkxGZkxXZXJBSmtyN2xRMjN2Nm12ZkFxOWRra1FPZnk4R2ZKVFFrS1BkanVnRDBsWV8yMTBVRnpON3N5b2hFZGRHTUtXVmdRRDlsWE5TaUF3?oc=5"
     },
     {
-      "title": "Silver Price Forecast: XAG/USD retests $42.00; seems vulnerable while below 200-SMA on H4 - www.tmgm.com",
-      "summary": "Silver Price Forecast: XAG/USD retests $42.00; seems vulnerable while below 200-SMA on H4www.tmgm.com",
-      "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON3VMbk9IT1ZIRDlQVTBxWXgxS3hGQ2s0anNJQ0ZsU00wRG9oNHF3aVpNNUp1VTVVcDE0bEQtM0g3UnpIckdULXZTZ2JHRS1XN01VZkYweFpSeWNjM1FPcE1QcTg0SkVQZDUtYUtGcXItNDNDd1hvTGZYWnJJcXVkc05PTy0wWDNBUlBURG4ybm9wSUpURVFScGdhS1ZYZ055eWotUnBjNVVEZkhsODR2dFRZNGZhdEJyTEVnYWphb3JEc2ZkdF9CN1ZmbzdLcWFhMUtyQTdWZlM2bW1raGw1bURFV2tuUnliRkE?oc=5"
+      "title": "Current price of silver as of Wednesday, Dec. 16, 2026 - Fortune",
+      "summary": "Current price of silver as of Wednesday, Dec. 16, 2026Fortune",
+      "time_ago": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yb2JpaHhFZVRndXlTV1ZJb3RDQzhsc3hvLWNsTkRyQU15eVpFSGd6R1dCeGE3cjNhcmtsSHBoeURmRDh5b19ZYjg4TEdyVDd2alFQcTh6bkxvMXZSQlAtSTZMbUlXMWhlZVgwc2l4Nlg?oc=5"
+    },
+    {
+      "title": "Gold and silver prices slide as as markets digest mixed U.S. retail sales \u2013 Kitco AM Report - Kitco",
+      "summary": "Gold and silver prices slide as as markets digest mixed U.S. retail sales \u2013 Kitco AM ReportKitco",
+      "time_ago": "7h ago",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYm9FZEpFMjl0NnJmdFFfME5RTkZjeWJnWUVjaUtVcUtwbi1zTm9RaXhwb0N2V1o0QVl3dHlMYkRtZFl1RFNldm1UTjBZUjl2cEFoNVE4clk5alJ6Xzc0cFpJcG11N0hWa3ZqY29JS0hjRURfaFNCS2RhYmZWTGUyUGNTakdmdVlfN1djY0s2ZS1Gc3pwNjVUX1ZGMHlNTi1jSTJhb0NpVm8tODZlNUUwNDBRaEN0ZWJJeWp4SA?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "106.05",
-      "change": "+0.05%",
+      "value": "106.57",
+      "change": "+0.54%",
       "direction": "up"
     },
     {
       "label": "US 10Y Yield",
-      "value": "4.84%",
-      "change": "-0.02",
-      "direction": "down"
+      "value": "4.89%",
+      "change": "+0.06",
+      "direction": "up"
     },
     {
       "label": "Real Yield",
@@ -1523,22 +1523,22 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "87.4",
+      "value": "86.7",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "36",
+      "value": "35",
       "change": "",
       "direction": "down",
       "note": "Neutral"
     },
     {
       "label": "COT Net-Long",
-      "value": "12,627",
-      "change": "-1,900",
-      "direction": "down",
+      "value": "13,905",
+      "change": "+1,278",
+      "direction": "up",
       "note": "Weekly (CFTC)"
     },
     {
@@ -1550,7 +1550,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-10.33%",
+      "value": "-11.01%",
       "change": "",
       "direction": "down"
     }
