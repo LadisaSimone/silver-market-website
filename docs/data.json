@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:38:02Z",
+  "updated_at": "2026-12-18T18:15:36Z",
   "price": {
     "value": 42.27,
     "change": -1.02,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-13",
-        "close": 43.849451
-      },
-      {
         "date": "2026-12-14",
         "close": 42.7709
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-17",
-        "close": 43.111106
+        "close": 43.194544
+      },
+      {
+        "date": "2026-12-18",
+        "close": 42.706376
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-18",
-        "close": 45.591671
-      },
       {
         "date": "2026-11-19",
         "close": 44.708192
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-17",
-        "close": 43.111106
+        "close": 43.194544
+      },
+      {
+        "date": "2026-12-18",
+        "close": 42.706376
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-14",
-        "close": 57.577376
-      },
       {
         "date": "2026-10-15",
         "close": 56.812676
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-17",
-        "close": 43.111106
+        "close": 43.194544
+      },
+      {
+        "date": "2026-12-18",
+        "close": 42.706376
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-10",
-        "close": 75.958255
-      },
       {
         "date": "2026-04-11",
         "close": 76.014
@@ -1430,7 +1426,11 @@
       },
       {
         "date": "2026-12-17",
-        "close": 43.111106
+        "close": 43.194544
+      },
+      {
+        "date": "2026-12-18",
+        "close": 42.706376
       }
     ]
   },
@@ -1438,108 +1438,102 @@
     "score": 4,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US Treasury yields at 4.98% (up 9 bps) remain the dominant bearish factor, despite bargain-hunting sentiment and a weakening dollar offering near-term support. Technical indicators lack conviction, with RSI at neutral and no signs of exhaustion-driven reversal.",
-    "watch": "US 10-year yield movements and Federal Reserve communications; a meaningful decline in real rates would validate the bargain-hunting narrative and confirm recovery durability.",
+    "summary": "Rising US bond yields (4.98%) and a strengthening dollar (DXY +28 bps) are creating structural headwinds for silver, while solar demand weakness threatens industrial offtake recovery into 2027. The gold-silver ratio at 85.6 suggests relative undervaluation, though it has not yet attracted enough contrarian buying to reverse the macro-driven sell-off.",
+    "watch": "US 10Y yield trajectory and Fed policy guidance; a meaningful decline in real rates would likely reverse silver's current weakness.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Elevated Us Treasury Yields",
+      "label": "Rising Dollar & Elevated Yields",
       "status": "risk",
       "icon": "bank",
-      "reason": "US 10Y at 4.98% (+9bps) creates persistent headwind; quantitative signal + news confirmation that Fed rate risks pose recovery obstacle = strong bearish macro pressure."
+      "reason": "DXY +28bps and 4.98% US10Y are dual quantitative headwinds; multiple news sources confirm Fed rate hike concerns driving weakness."
     },
     {
-      "label": "Sentiment-Driven Bargain-Hunting Rebound",
-      "status": "supportive",
+      "label": "Persistent Downside Sentiment",
+      "status": "risk",
       "icon": "people",
-      "reason": "Multiple sources (Kitco, FXEmpire, Livemint, Deccan Chronicle) confirm bargain-buyer recovery narrative and dollar-stall tailwind; +2.13% move on day aligns with optimistic news tone."
+      "reason": "12+ news sources today cite 'downside risks persist,' 'rate hike fears,' and 'second weekly fall'; consensus tone uniformly bearish."
     },
     {
-      "label": "Silver Undervaluation Vs Gold",
-      "status": "neutral",
-      "icon": "flows",
-      "reason": "Gold/Silver ratio 85.9 is 20.9 above historical average, signaling relative silver undervalue; quantitative signal supports long-term rebalancing case but does not override near-term macro headwinds."
+      "label": "Weakening Solar Demand Outlook",
+      "status": "risk",
+      "icon": "industry",
+      "reason": "PV Magazine reports solar demand weakness expected in early 2027, reducing near-term industrial offtake tailwind for silver."
     },
     {
       "label": "Technical Setup",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 42.7 is neutral mid-range; +2.13% recovery is modest; -6.3% drawdown from 30d high shows recent weakness without oversold setup\u2014mixed technical picture."
+      "reason": "RSI 42.3 is mid-range (not oversold), -7.3% from 30d high shows weakness but no reversal signal; momentum is neutral, not supportive."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Only volume proxy available, no actual SLV flow data; news reports rise in price but magnitude of institutional positioning remains unknown\u2014confidence capped at medium."
-    },
-    {
-      "label": "Industrial Demand",
-      "status": "neutral",
-      "icon": "industry",
-      "reason": "No sector-specific or industrial demand signals in provided evidence; score reflects absence of data rather than evidence of weakness."
+      "reason": "No direct SLV flow data available; volume proxy only. Score reflects absence of confirmed institutional buying signals."
     }
   ],
   "stories": [
     {
-      "title": "Gold, Silver Rate Today, Dec 17: Yellow Metal at 1.25 Lakh/10g - APAC Media",
-      "summary": "Gold, Silver Rate Today, Dec 17: Yellow Metal at 1.25 Lakh/10gAPAC Media",
+      "title": "Silver Price Forecast: Momentum stabilizes, but downside risks persist - www.tmgm.com",
+      "summary": "Silver Price Forecast: Momentum stabilizes, but downside risks persistwww.tmgm.com",
+      "time_ago": "5m ago",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdlQyZmVFOUFvT1dxcWxfc0Y2b3MtdU1BVmh1b2FvYnJzSGV4cHZZXzRXLWRIVlU3b2tkUEE1cEdzM0tKS2pRT0xEeWxzQ3FvZFZ6QWpkeF9vM1BHV0Fza3hWTmdIeklnYkZIUVI5d2FST3djbXJfSi03WEgzV0lLY0ZqX2xrT2d5RnhoV1VhbkJ2TXBDR1oybUNZQVdSQWoxdzBxTjBOWXpUVFZfUXBDZ1F4ZnAtWVVpOTRHWExsRTNkbU1NbDVWT0d0UXZhQm5GNS13?oc=5"
+    },
+    {
+      "title": "Silver Price Forecast: Downside risks linger as momentum steadies - www.tmgm.com",
+      "summary": "Silver Price Forecast: Downside risks linger as momentum steadieswww.tmgm.com",
+      "time_ago": "9m ago",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU0dpVzJLU1JjaE0xeUR6RzhHV28tQlpKbUhCZkRJdm5vM0wycnAwYV83akxVR0ZrU1NCcnNpa3ZhdnFwWXdkOWs4Y21mYWFLNXl6TzFfVWQ2ay1HZmlEcmtydzdUSUh0aDRkUGlLRW1FMzd0NGt6ZDlOY3pNejNHem8xUFZiMko5MWxJcjhYNm13bmhVNlZsbG9aZGR2UldnRXJHOGdCWW1sTk00dVVDa2FGMnJRZjd0eDBvUmFYNC1yZktSbWVXT2N3MFNfNTBk?oc=5"
+    },
+    {
+      "title": "Gold, Silver Rate Today, Dec 18: Precious Metal at 1.25 lakh/10g - APAC Media",
+      "summary": "Gold, Silver Rate Today, Dec 18: Precious Metal at 1.25 lakh/10gAPAC Media",
+      "time_ago": "50m ago",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzI4S2hHOE91UEZVZjI2WEMwMW9GbHlRdXRsTEt5cUJYQnh0VV9Fczc3RUdQYjlzVHgwSkRERzBUYnRQdXRTN2RtdEtiSXR6SHJhb3dDdTg4c3pNMTkxZlhERlIzcThsbDY0bVJERXNrZVBzX0syMG1mVE5Ia09Mc2hGM2wwSExyZjNHejd1akptcHBmcVpLaGdtcXh1a3RPVzBRdDJlaw?oc=5"
+    },
+    {
+      "title": "Silver Price Today on December 18, 2026 - USA Today",
+      "summary": "Silver Price Today on December 18, 2026USA Today",
       "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlhMSDVBVVJSWmdqanpqNVhVV3FaYnNWUm5ZX0JnWVNuVk5oUDVuaGcyb2FTUF9SZ3UzbDI2eG16blo4aThpQlJGSGlqUEdBQkw2QnFhU3VYVGZFRnpZd0V0Y1BzNHNyUy1KTlo2OTgwdUQ3NC1kb0JlVy1jTGo0NkZPUXZkTHI1SVBLeWhFWnNWcVJfQXViaFcxLVlsdzZEUFA3cm83cUw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV29GaHpVSHV0Z0JvMkVad1VoMy1PSGVlcjNVU29NTTREOWVXZ1dER3BKMDlsZjhTUUY1M3hfaUlUd1M5RXZfYkZ2eVMtRnpXSElMMENLcUliSmZEVVh1WjVtajQ0RVF0V0N1dDFDNDNPVnA0eXQ5cmpqRnpGalAyV3RzS0pKZFhsMzJIaXE4U0laRU95REZQWFdEZWRMa2EwRnJmZV9B?oc=5"
     },
     {
-      "title": "Silver Price Today on December 17, 2026 - USA Today",
-      "summary": "Silver Price Today on December 17, 2026USA Today",
-      "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWllT2xEUHBwaC00ZHNJNzd2VWJvbkRkNXY4VnE4SlhObU9pUzVzU091bnN5VFlVT2pGcXl4MjFPeXppOUJmb0d4SnlMRFlEZzg4NmY1UkNPTGxJa3BKZ2hMR1lKQUZ2T29RNkxfRG1tSnRjMzRLVWRXYUprWWw2cmozajR2YmZNUE1LQ0hndUFVZnJZZXBBUm1mS1FZdktJU1RXeDVR?oc=5"
-    },
-    {
-      "title": "Silver Rate Today in Uttar Pradesh (17 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Uttar Pradesh (17 Dec 2026)Kotak Neo",
-      "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
-    },
-    {
-      "title": "Silver Price Today In The UK: 17 December, 2026 - Forbes",
-      "summary": "Silver Price Today In The UK: 17 December, 2026Forbes",
+      "title": "Silver prices expected to consolidate in early 2027 as solar demand weakens - pv magazine USA",
+      "summary": "Silver prices expected to consolidate in early 2027 as solar demand weakenspv magazine USA",
       "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GY2NSNTc5Y0RCLW9QeXlCNDFpZ21IRFpsbDFWTXZSUTYwNWZPckFSak1ZZzhRaUk2azJ0WFZJWjFuXzc3bGxyVnRLMFNtemdYMktkZFlIUWE0N05HWHZQd05IRHpjR0tY?oc=5"
-    },
-    {
-      "title": "Gold and silver recover as bargain hunters return, crude oil and equity futures rally \u2013 Kitco AM Report - Kitco",
-      "summary": "Gold and silver recover as bargain hunters return, crude oil and equity futures rally \u2013 Kitco AM ReportKitco",
-      "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0tsT2NXemJwb2k2UnUycUFqSGZCNGN5cG0tS1Q5MDBQTHF4VWIwRU5HUEVzeGN1VTVCOVpVYWtpNDIwTGs0S0VWQVhFVkpKcU1iOHFmUmZjb1ZwME90RndGRjRRZDV0RDAyWDMwUnctOTl1MVAtX0h0Q2hndXFzQ1V5am1jYm52TXh1Q3hZTlZfTllSa1ByMlhLb0YwcWNLRXNVUTFIeVJNNHF1N3lNR2l6WENnUjdqNlZ0Rk93?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVUFpZXZLOWJPRndMR3dNcXRkTG5yQmk1b1UxWE9aNzUwb1FkYWdzSTRJMUZBSExqTk5NN2c1VEd0OXdacmducm92b0doN2pqdWZFYmYzTnZkNXNNMS1mWFdJZ1VLYkRvQ0pMM1F4bU1hc3AwS0l0cWFPX2I0bkNMc0hvVFBwdDBtQ1l4VllnOV9FVVhUWTQ1Z3l4clY3X3ZraVBRaFlpaFV1VHoyNlhYMy15bTlOZw?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "106.16",
-      "change": "-0.31%",
-      "direction": "down"
+      "value": "106.26",
+      "change": "+0.28%",
+      "direction": "up"
     },
     {
       "label": "US 10Y Yield",
       "value": "4.98%",
-      "change": "+0.09",
+      "change": "+0.01",
       "direction": "up"
     },
     {
       "label": "Real Yield",
-      "value": "2.77%",
-      "change": "-0.01",
-      "direction": "down"
+      "value": "2.81%",
+      "change": "+0.04",
+      "direction": "up"
     },
     {
       "label": "Gold/Silver",
-      "value": "85.9",
+      "value": "85.6",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "43",
+      "value": "42",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1560,7 +1554,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-5.44%",
+      "value": "-4.48%",
       "change": "",
       "direction": "down"
     }
