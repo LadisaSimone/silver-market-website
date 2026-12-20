@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:48:17Z",
+  "updated_at": "2026-12-20T17:53:21Z",
   "price": {
     "value": 42.91,
     "change": 0.0,
@@ -23,10 +23,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-15",
-        "close": 42.713463
-      },
-      {
         "date": "2026-12-16",
         "close": 42.204091
       },
@@ -41,13 +37,13 @@
       {
         "date": "2026-12-19",
         "close": 42.9065
+      },
+      {
+        "date": "2026-12-20",
+        "close": 42.9065
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-20",
-        "close": 41.678883
-      },
       {
         "date": "2026-11-21",
         "close": 41.08
@@ -163,13 +159,13 @@
       {
         "date": "2026-12-19",
         "close": 42.9065
+      },
+      {
+        "date": "2026-12-20",
+        "close": 42.9065
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-16",
-        "close": 57.567648
-      },
       {
         "date": "2026-10-17",
         "close": 57.116
@@ -425,13 +421,13 @@
       {
         "date": "2026-12-19",
         "close": 42.9065
+      },
+      {
+        "date": "2026-12-20",
+        "close": 42.9065
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-12",
-        "close": 75.805668
-      },
       {
         "date": "2026-04-13",
         "close": 74.797523
@@ -1435,6 +1431,10 @@
       {
         "date": "2026-12-19",
         "close": 42.9065
+      },
+      {
+        "date": "2026-12-20",
+        "close": 42.9065
       }
     ]
   },
@@ -1442,79 +1442,85 @@
     "score": 4,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US bond yields (4.98%) and persistent Fed rate-hike expectations are compounded by Bank of Japan tightening, with DXY +30 basis points creating a sustained macro headwind for silver. The 85.7 gold/silver ratio suggests relative undervaluation and may offer some technical support if monetary headwinds ease, but current sentiment and industrial demand weakness limit near-term rebound conviction.",
-    "watch": "Bank of Japan rate-path messaging and any Fed shift in rate-hike expectations; a meaningful decline in US 10-year yields would improve silver's setup.",
+    "summary": "Rising US bond yields near 5% and a strengthening dollar (up 45 basis points today) are the primary headwinds, raising the opportunity cost of holding non-yielding silver. Silver's elevated premium to gold at a 20.7-point ratio discount suggests structural undervaluation that could reward contrarian positioning if macro conditions shift, but that reversal is not yet evident.",
+    "watch": "US 10-year yields and Fed policy commentary in early 2027; a sustained decline below 4.75% would materially improve silver's setup.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Hawkish Monetary Policy Headwind",
+      "label": "Dollar Strength And Yield Headwinds",
       "status": "risk",
       "icon": "bank",
-      "reason": "DXY +30bps, US10Y 4.98%, Bank of Japan rate hike, and persistent Fed rate-hike bets create cumulative headwind; two independent quantitative signals (DXY and yield) confirmed by multiple news sources."
+      "reason": "DXY +45bps and US10Y at 4.98% create dual bearish macro headwinds; both quantitative signals confirm opportunity cost of holding non-yielding silver is rising."
     },
     {
-      "label": "Weakening Industrial Demand Outlook",
-      "status": "risk",
-      "icon": "industry",
-      "reason": "PV Magazine reports solar demand expected to weaken in early 2027; single quantitative proxy (demand weakness) backed by sector-specific news source confirms structural tailwind against silver."
+      "label": "Silver-Gold Ratio Disconnect",
+      "status": "neutral",
+      "icon": "flows",
+      "reason": "Ratio at 85.7, +20.7 above historical avg, signals silver undervalued vs gold; quantitative signal conflicts with bearish macro drivers, creating asymmetric risk/reward."
     },
     {
-      "label": "Mixed Technical Setup With No Confirmation",
+      "label": "Technical Stasis And Consolidation",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 48.6 neutral and -7.5% drawdown lack reversal confirmation; no oversold extreme or support bounce visible in price action; technical picture is genuinely mixed with no bullish signal present."
+      "reason": "RSI neutral at 50.3 with -7.5% drawdown but no oversold extreme; news hints at 2027 consolidation; lack of momentum conviction supports sideways bias."
     },
     {
       "label": "News Sentiment",
-      "status": "risk",
+      "status": "neutral",
       "icon": "people",
-      "reason": "News is mixed: price stability noted, but dominant themes emphasize downside risks (solar demand weakness, persistent rate-hike fears, 2026 performance concerns), few bullish calls despite Pan American undervaluation mention."
+      "reason": "News is split between local price tracking, 2027 consolidation forecasts, and stability signals; no clear risk-on or risk-off conviction evident in coverage."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only cannot confirm institutional positioning; confidence capped at Medium per data availability limits."
+      "reason": "No direct SLV flow data available; volume proxy only limits confidence; directional signals cannot be confirmed without institutional positioning data."
+    },
+    {
+      "label": "Industrial Demand",
+      "status": "neutral",
+      "icon": "industry",
+      "reason": "No sector-specific or end-use demand signals in provided data; score reflects absence of bullish industrial tailwinds rather than confirmed weakness."
     }
   ],
   "stories": [
     {
-      "title": "Gold and silver prices remain stable for a week - myRepublica",
-      "summary": "Gold and silver prices remain stable for a weekmyRepublica",
-      "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVU82UDJnSWt4WWx3MzhaSVR2aW1lZzlJekJTc2R0ZVkzdlp4QVpRM2VmSjN4YnpjdjlCX0lnUEtlOW9iRW5td0trTjM4TGNDTGljc1hXZDc5M1J5NXdtYWI4RzRVbzBjWW93NEVQNmlQS1JvdW93WENnVERScUpfd1c3ZWdYQVBaOHVkZzBPV240VHZBZ1FQQjVKOXByWkZDMjRjOA?oc=5"
+      "title": "Silver Rate Today in Sitapur, 20 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
+      "summary": "Silver Rate Today in Sitapur, 20 Dec 2026 - Live Silver Prices Per 10gm & kgKotak Neo",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBLWlrZVRmSjB2dExWTEkyMXZ3WVh4bHY5R1g2c3d4eXRiWHZzVE0tYVMyT085RDhFaVdJd01tdTJzd3RhRlRUSmo0ZVRZLWxrckRET3Y0bnNnOENLaGhKU2xTdG9BYndyYjE3SFctYUowdnNpM0E?oc=5"
     },
     {
-      "title": "Pan American Silver (NYSE:PAAS) Looks Undervalued on Decent Value Metrics - ChartMill",
-      "summary": "Pan American Silver (NYSE:PAAS) Looks Undervalued on Decent Value MetricsChartMill",
+      "title": "Silver Rate Today 20 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
+      "summary": "Silver Rate Today 20 Dec 2026 - Live Silver Prices Per 10gm & kgKotak Neo",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5"
+    },
+    {
+      "title": "Silver Rate Today in Jharkhand (20 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Jharkhand (20 Dec 2026)Kotak Neo",
       "time_ago": "8h ago",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQl9sYTdEOTlhUkVkU2V3T1ZtYlgxdDFkSFlSSEdoOERqT2xQc2NSN1hMd2UtNjVJUGhpUkxyRXBSRUdCREp4UVFIeEstLVg1alpxWTlONVNxVWsxUkpDTEt1REM1aElDZnhVNmhhWFlqSV82bVJxWDBNQnlfd3BJTFpmTlJWNTJoYWgxbWx6aDFrc2lmdFJZT3B2Y0dEUmtlYUNmTXFLMTRPZ0pXUkRvcXFDemczMVM2MmFJbTkxUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yRWh1TVpYQzVSU1NHLWFPNUNNQk92aUhIcTNRZTJ4Q0liSG5Fak1VVk9MUkRLZW9QUVExd0xNM0JVcXk5ZGRzLXowc1ZNZWlHWXhYMzhFcGlBSGxTck5ESm51aHBCT21vVVFJTER2d2E0bEhONlg0Xw?oc=5"
     },
     {
-      "title": "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silver - Livemint",
-      "summary": "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silverLivemint",
-      "time_ago": "9h ago",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZGQ2aGNPLVhmbHdvQUVuY1BROGFxdzNwZGZIUHhiT0tid01RZ1FwY0pRc3lTN1JUcTFGSTduUURMUk9YYWpQT2dlNjhOZk5xYU1FU09mY0ZIeHhKNzk5b0NyMy1XcUZuWFJIbHpVdzN2TXhmQWtmRDNUQkczMUpXV1VZRmdSdzIyMzcya2ZBWDVIYzdTd0pkQVJjWXF5U1NZQVJpbXdoV0M0eUJnMU4yV1FiMUxUSF9vdzVnVWd0WUY5di1SbW5DaHYzdGVpemxXMG5pczUtQTR2MFJSaEtXTGd3Y3hvSDJYVHFieEdWUE95c2g2SDFGMGNUR2NvVkRyYWl0STUtQlNiR2M3eE9Z0gGUAkFVX3lxTE00U0psV0JKeHJ0U0JhbFVOUFRyb0QyN1NXRUNnU3BPOVBTQjR3NDgyRnFmek1kYnVOZXh4N3VkdG5PZFRqeVJFT0xYZlNObDRtWTBsY1RFd3ZSbF9lLUdpTTNvSEhLSFZlTXlRWHlsYVg2elJzR0VjODkwSmg1Z016dkJoVHYtMUhxWWxPNXpoY3VYVzJ0aWx6d2JqTFYzRlpYY1pWaTFVckhwMldJelNVUlp5RzJHT3NyVERFT3NSOXFlVDVra2N5dW9IU0F3YjlfWjNXUVJGTmM4Z0VzOHVaSE1Fc2pLRzdJdzVCbEdRUzV0MjRrSVZzZDlOY1lNRDE1ZmNhOUExR19zcndSamE4YVB5VA?oc=5"
+      "title": "Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here\u2019s why - Livemint",
+      "summary": "Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here\u2019s whyLivemint",
+      "time_ago": "8h ago",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQS29kZ3dadW53VjdWOERkZ1YwRkkxQ0s0RWRxZTBRcm1VbDdFZU9rX0lSeHdoS1haNGZoWjlOb3ZqaXJEenBjLWZXMUpjVlVIV1RGdWJSWXN3NzIwUFplalE4eExpNkViMXBKUG5rQjVGTUh3OHVUN1pySkJTWF8yajdPVDFDNTBhdDI4d0FCY0QyVVFrYWc1WG5zQ1VWY2l2OFo4Ui0yUE15R3gwT1ZfM3ZHNDFval9jRS1JRnE5RHNWa0pDTTUweWlGcE8wc20zeE1PSF9nWWk0MkRpejBvc2RvcjVicnByeUo0WW1GZ0Y5NTRoQ1NwaXNEdXEybmtzUnVPSS1zZUJxYUZN0gGSAkFVX3lxTE9udDBNdmhKRUhGQXVabzJxcDRZMVQyWlBJUzBZc0QxM2xIVk54cDg1aVNlX1FpNGx6Mjdmdk1BQlBQS0VqN2s0aVQyRDV6b1QyX19ET1ppa2pUaFNUdDRmanhqQlY0UDJrZGJiajBnTFYxSVFtOVd2ZE1GTzh3MF9Oa0QzYnpPNUM2UTVjYTRORUd6eDNrSWgxVDdEZHdIckJjWWpWWWZjX2Q4aVZOQ2pVN29MeGhqTzBGMGdtcl95SGp4Mm9aVDZ5UVhTZUNvWThXX3BpNlZ3TjVMa2p5UHAxdlc5UXFEWG8tRXNsVEs4QzVlZHFUVlVBUzJTMGY3QnBYYkpjYjd6aHl0Mk1sbU1ldEE?oc=5"
     },
     {
-      "title": "Gold, silver prices buy range - Gold near \u20b91.23 lk/10g, silver at \u20b91.4 lk/kg; MOSL's Navneet Damani sets key levels - Livemint",
-      "summary": "Gold, silver prices buy range - Gold near \u20b91.23 lk/10g, silver at \u20b91.4 lk/kg; MOSL's Navneet Damani sets key levelsLivemint",
-      "time_ago": "11h ago",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRVE5MjZpTTZzWDhPQXJ6VDBhekRWb1FXVlVHZUpFYWEwMjRlSzd0SXVSU3VjdHV2NGFvUDJyZXBtNVZUUS1oUVl3NFZiSkFNaGV3NnpIZG1pWW9oVHdubEtjU08tTGVjSE9YWDc1NmQySDEzNWRJZ3BQUUx4dnYtRVl2LVozY0lMT0lNMVEwN1BDMlBXMUZwamtlZEEyNUJ6TlFEcG1UWFBkOGhqeVhDVHY4eUY0RkJzLUJMOVhaMkxUb0dtSmxSWlozSGpJdkx1UTBQNTBxdmlEUy1lTWdtakZWQlE3SjFKN2VfTG0ya0FIV2x2Nmdfd0w5LVpkdnFHV25hbDBoWXrSAY4CQVVfeXFMUHlZWi14em9wc1VvcEktZlhzX042WV95OTMzX2RQQVB1MnJTbEZpSlp2TUlFelA0bTNYek1CRFo0cEpDbnFmNWNPQVRKeVlsQ0xxWE1janJ0bUVvTFlwXy1yeUJsRzhVcmx5eUZGZENWWjF2LUpXZlBld2c5S25RQVRLeVNXNy1sRm03d01fYUw4Zi0xQmhJUFFiRnEzRTJxdS01WVAyZkVOdFhSaS01MGZqQzhVeTBoMmF0VEZxQ0MtQjNna1Jia3ViczVabXp0VXVUUm5aRHVkOVh1Y2dFTmtIUlAta2taRUFrN3psUXhqajVndXI1LXhuUHJFdVc1QWhLZDJrRWRhQ2dGVlhB?oc=5"
-    },
-    {
-      "title": "Silver Rate Today in Delhi (19 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Delhi (19 Dec 2026)Kotak Neo",
-      "time_ago": "15h ago",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6UDRQRXF4dE5fS1dmTHF4UXdWNG44QmR1X3FuYVNNNGM0UE1ENzJKWE9uTmxZTHlDMmJPSjJxZmY2NDk5TFNLOG9wTTN6MkktWDZCVkxaeU9Mekd1MnZHZ3A3Mzcya214M0hwWmEyU3lBeVU?oc=5"
+      "title": "Silver Rate Today in Hamirpur (19 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Hamirpur (19 Dec 2026)Kotak Neo",
+      "time_ago": "14h ago",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4M0VBQWhZZzNpMXFBd2Fndm01dHB1Tkxfd1VfT2cxSVUyUk1WYWVXRnhxN1JrWDhDbHptZHdDLWgtNkducGpKMUlobnpXTGk1V0hTWjJPYU5iWEJlQWNQZkp5eFdKZVpmQ0g2eHZEZWxzaE5OQTlB?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "106.29",
-      "change": "+0.30%",
+      "value": "106.44",
+      "change": "+0.45%",
       "direction": "up"
     },
     {
@@ -1537,9 +1543,9 @@
     },
     {
       "label": "RSI (14)",
-      "value": "49",
+      "value": "50",
       "change": "",
-      "direction": "down",
+      "direction": "up",
       "note": "Neutral"
     },
     {
@@ -1558,7 +1564,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "+2.95%",
+      "value": "+4.45%",
       "change": "",
       "direction": "up"
     }
