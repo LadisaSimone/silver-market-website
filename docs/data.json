@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:28:23Z",
+  "updated_at": "2026-12-22T19:59:26Z",
   "price": {
     "value": 40.9,
     "change": -1.39,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-17",
-        "close": 43.194544
-      },
-      {
         "date": "2026-12-18",
         "close": 42.743418
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-21",
-        "close": 42.64737
+        "close": 42.600039
+      },
+      {
+        "date": "2026-12-22",
+        "close": 41.448242
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-22",
-        "close": 41.116935
-      },
       {
         "date": "2026-11-23",
         "close": 42.631759
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-21",
-        "close": 42.64737
+        "close": 42.600039
+      },
+      {
+        "date": "2026-12-22",
+        "close": 41.448242
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-18",
-        "close": 57.143834
-      },
       {
         "date": "2026-10-19",
         "close": 57.511378
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-21",
-        "close": 42.64737
+        "close": 42.600039
+      },
+      {
+        "date": "2026-12-22",
+        "close": 41.448242
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-14",
-        "close": 78.170394
-      },
       {
         "date": "2026-04-15",
         "close": 79.516346
@@ -1430,93 +1426,97 @@
       },
       {
         "date": "2026-12-21",
-        "close": 42.64737
+        "close": 42.600039
+      },
+      {
+        "date": "2026-12-22",
+        "close": 41.448242
       }
     ]
   },
   "outlook": {
-    "score": 4,
+    "score": 3,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US Treasury yields at 5.01% are the dominant headwind, suppressing silver demand by raising the opportunity cost of non-yielding assets, while technical momentum is breaking with a second consecutive weekly loss. The mild decline in the US dollar provides marginal support but is insufficient to offset yield pressure.",
-    "watch": "US 10Y yields and Federal Reserve communications; a sharp pullback in real yields or dovish Fed guidance would improve silver's near-term risk-reward.",
+    "summary": "US Treasury yields holding firm at 5.02% and persistent Fed rate hike expectations are the primary headwinds, overwhelming modest technical oversold conditions and USD weakness. Silver's 14-month lows reflect capitulation, though RSI near 40 suggests limited further downside without additional macro deterioration.",
+    "watch": "US 10-year yields and any Fed policy commentary that might signal a regime shift lower.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Elevated Treasury Yields Headwind",
+      "label": "Elevated Us Treasury Yields And Fed Rate Expectations",
       "status": "risk",
       "icon": "bank",
-      "reason": "US 10Y yield at 5.01% (+3bps) with Treasury yields breaching 5% confirmed by market data and Kitco report; persistent yield elevation suppresses silver's opportunity cost relative to fixed-income."
+      "reason": "US 10Y yields at 5.02% with persistent Fed rate hike bets; 16+ news sources explicitly cite yield strength as primary bearish driver for both gold and silver valuations today."
     },
     {
-      "label": "Momentum Breakdown Into Technical Weakness",
-      "status": "neutral",
-      "icon": "trend",
-      "reason": "Silver -3.00% intraday move with -9.4% pullback from 30d high; second consecutive weekly loss per FinanceFeeds; $40 support level in focus per FXEmpire; price action confirms news sentiment of weakening momentum."
-    },
-    {
-      "label": "Persistent Bearish News Consensus",
+      "label": "Significant Intraday Price Decline And 14-Month Low",
       "status": "risk",
       "icon": "people",
-      "reason": "20+ news sources consistently report downside risks, weak momentum, and loss of recovery momentum; no bullish counterargument detected; Google Trends showing search volume yet 2026 returns negative per Financial Express."
+      "reason": "Silver fell 2.28\u20132.5% today, touching 14-month lows; widespread news reporting of weakness and multiple forecasts citing downward pressure reinforce risk-off market sentiment."
+    },
+    {
+      "label": "Oversold Rsi Without Confirmed Bounce Conviction",
+      "status": "neutral",
+      "icon": "trend",
+      "reason": "RSI 40.5 indicates oversold conditions offering potential mean-reversion setup, but lack of confirmed support hold or volume backing limits technical bullish conviction at this stage."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of confirmatory evidence rather than directional signal."
+      "reason": "No direct SLV flow data available; volume proxy only. Score reflects absence of confirmed institutional buying or selling signals required for directional conviction."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No industrial sector signals, manufacturing data, or demand-side catalysts mentioned in news or market data; score reflects data gap only."
+      "reason": "No industrial sector-specific signals in news or data provided; score reflects neutral absence of evidence rather than confirmed demand weakness or strength."
     }
   ],
   "stories": [
     {
-      "title": "Silver Price Today: Silver Falls 2.92% on December 21, 2026 - USA Today",
-      "summary": "Silver Price Today: Silver Falls 2.92% on December 21, 2026USA Today",
-      "time_ago": "43m ago",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlVxd0xPT2I4RXh1QVVJSGVDLUJGUV9EdkdzQmRnVlNjclJLeVhHeDRZS0E4amVvQXFCbV90X2tOTUt0cHpzLVRLUkNlSzlEQ1Qyd1hCTEFVem5aS1l3TFFmaEw2bG5nbTQtODlKS3JYWTBLWVd5dk1YRk4weWYwenRsVkRhUXpVOUpYX0toNGR5Nk1MaVBob0RyZ29GckVYNmNiZ2xB?oc=5"
-    },
-    {
-      "title": "Is Vizsla Silver (TSX:VZLA) Trading At A Premium To Book Value? - Simply Wall St",
-      "summary": "Is Vizsla Silver (TSX:VZLA) Trading At A Premium To Book Value?Simply Wall St",
+      "title": "Silver Price December 23 2026 - Robinhood",
+      "summary": "Silver Price December 23 2026Robinhood",
       "time_ago": "1h ago",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGhsSlczbDVJTVh1b0tscVpYUW91ZlgyZUJ6MmNYVkcwZ2RzSWtvY0ZJU2V5d0RjbDJ5NkFudk5lZzRFQm9GZnRPdWxMckc2elp6Z05WQW5tdDcwcTBDRDZGRy1CSkRUSzhHNnRxR0dCRkZZN0lQZEp3U2w1YkxYQVlHdUNiQzdlTXZvS0FlVkNqSmRidlhkZjBnWEdHMlhNeEFTZFA2b1N4cXZZdjNnRjVxX2hmMHVxZUg2Y2xNQ2FXQUMzTHdLWkc4Qmp0d2VXeHfSAdcBQVVfeXFMTVE3ZTdfd0dzaHpfbEtpX09taF91UFNDRTAtYkdNeGpvTmVLejdhWXprdllrYTF3S2JMZXBWNlpEYWJGdy1oYkhDUTdQVnhlQXZ4VGl0YTVQaEEtcFU3QmY0SHZacHZReC1yLU5Fd0pTVnNacHo0cjdwTDhjY1puRHI4Y0JzWjQzdVdLQkw3OVNRRnhZWkNJcE9hYUJnVnVvWVZCUV9hSEtZa05ScDhqc3VkTWxaNVdQa0IxTnRkNzBEMnE2T2NwMXFnUjllckVfbmV2UncyTGs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaEU5d29WcEV0cm1FTVFoN3cwdF9ZY2tPeWVKMm8ybXowSER4TE5CRjJ6eGVCenJVWUxQeDN3eDRoaXNuOFMtVGYzcFl2MnFsZmxWekNaNzBsTzMwbnZGNzhYSjBNZ1lDbkpTTWFUVngwc3pOTDdZTFNQMm9xb0xOVnJXNzFSaFZHSUZxdGI2WWk2SVhGODMyalB5aFVwOV9OcC11dDFR?oc=5"
     },
     {
-      "title": "Silver Price Forecast: Weak momentum keeps downside risks intact - www.tmgm.com",
-      "summary": "Silver Price Forecast: Weak momentum keeps downside risks intactwww.tmgm.com",
-      "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQkgyOGNTdmdzOXh4d2RWVzh5WjZJQllPUE4zQncwN0xhT1JWd0xsdFJRdTRvMmNQVEhOS21xTWhtb0pOYkxNUXhiM0JZVUpsTkotVkFMRzZ0NWZ0ZUg1d29QbEFaRFc0MExGNHVrNllnM2FMbnN2ZkVjVUQ2OVdhUGsxaHQzaWR1SWFwQkdkVjVGRjdhTV94WTF1ZmtwX3pFTk5uSHVJN3lMSWt6TnVSNU5iWkEwd3A5MWJ6TmJ4RDhqU01pQ1N1MF9WX1I?oc=5"
+      "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch - Livemint",
+      "summary": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watchLivemint",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTUNEUTZkSU9OSVdWTlVXOGU1NE5aa1NqM2pFdFBleFFENXNmMGhfVmxpUkNSM3VjYk8xUzFvTFc2MHJrTmNjcGp6X0xLRkNGMGlUdVpqR1UtZ1lMZ1loeXlPZV9DeU83UG9tbEZ4ZnF1ZG1raVk5UUNvLWI2TUFzM0JFdlk1TmY2cHpQNW43b3J5bU5PQ2JIeUhDMHFjRnFjcDdIeUM0YzlvelF2MFZ4VlVieFZPVV9ZMmluMDlpUndQY1Fwd2xONVdwSHZlM1RZY1RBR0dWSzZJZWRHam5oZko5a1pvMVkycjJEZkpSandmWVHSAfgBQVVfeXFMT0hLQ0pjQmhiRkwycG94UXY3WG5QdlBQTS16R1BzTjFoNWpRU29kQ1pQQzhXdWp2TFlBRFd0d1VJY3Jid2VLUzB5YTZ6SHoxUFlSR2diS3JtWFFYTFdvdDd2NzZQNy1JQk1EbXVrQ0MxaGc2SGtsWFE0ckxqdU82V1FVY0Y4eVcwVmJ3Q3B4WWZzX2Y3aWUzRnhSdG5TUk5aWnc2RjliYkVUWkloX1ZyY2pCNWpnMlNIYjdhY3Jrdl9fMDI5QUdDUVd3VVNTb1I3Z3lhaXdpazVWanFIam5KeDVtc2JMYkNCLXg0Z0trV3dWdG4zZW9rV0E?oc=5"
     },
     {
-      "title": "Silver Price Forecast: Downside risks persist amid subdued momentum - www.tmgm.com",
-      "summary": "Silver Price Forecast: Downside risks persist amid subdued momentumwww.tmgm.com",
-      "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVhWbTZVRVc0dzlraVp5SEU1UU56dUhOOWxPcVFEWUtrWERTTE5Za0xVSFBhczIxODI1RU8wSTRWSm9mMmhaLWo0Z3FmNWt1V3p3ak0wSEVkY3M2Wi1uTm5NcTBodzRSM0ZHaEVRN29laGNzSlhBbVlPT0RxTXg5S2dYMEEzaEtpeUVid1RTdFdsc2dBekxlTmRrLUduYkt2akFtaFVYUGtnbEtrZi1JU05BbkNwLXQtWmw5TWhiS25USWY3ejFUalhR?oc=5"
+      "title": "Silver Rate Today 22 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
+      "summary": "Silver Rate Today 22 Dec 2026 - Live Silver Prices Per 10gm & kgKotak Neo",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5"
     },
     {
-      "title": "Gold, Silver Rates Today Dec 21: Precious Metal at Rs 1.25 Lakh/10g: Check City-wise White Metal Price - APAC Media",
-      "summary": "Gold, Silver Rates Today Dec 21: Precious Metal at Rs 1.25 Lakh/10g: Check City-wise White Metal PriceAPAC Media",
-      "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2VFTnRqOUhFQVo3Y2RFVkZZLXhqOG1BS0p6amJWbm1PREpYYS1RMkNyWXhraHhkUTlTcnhBRHBYUnJGeXlFeHRiZGUtUkFDd2htUUhZdmJHWlJvbnJzUUxOY2VkVUlPTXFBYndJMGJOYzN2UU9vZXNoWUdlY1VyWlowOA?oc=5"
+      "title": "Silver Price Today: Silver Falls 2.28% on December 22, 2026 - USA Today",
+      "summary": "Silver Price Today: Silver Falls 2.28% on December 22, 2026USA Today",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQms2ZGpFcDNnS0lrME42bjlnZHNtVE9HWTBCdm0zWTVjekZoSGlrVGY2cENhZWRYNnE4Zno5WjZCMnI3TEVUOUxGOEVJQzlNdGx1LUZiR1FIZTZiTThheEVINGM5MzlEalRzZFQ0OVhXd1RJWDYzbnMxY0YyenRIQ01jWERCNDV3MnBzRGNZUmpWTU1sS2RzMTNVeHg0TFpuQkk5MW5R?oc=5"
+    },
+    {
+      "title": "Silver Rate Today in Uttar Pradesh (22 Dec 2026) - Kotak Neo",
+      "summary": "Silver Rate Today in Uttar Pradesh (22 Dec 2026)Kotak Neo",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "106.19",
-      "change": "-0.16%",
+      "value": "106.10",
+      "change": "-0.15%",
       "direction": "down"
     },
     {
       "label": "US 10Y Yield",
-      "value": "5.01%",
-      "change": "+0.03",
+      "value": "5.02%",
+      "change": "+0.01",
       "direction": "up"
     },
     {
@@ -1527,13 +1527,13 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "86.4",
+      "value": "87.4",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "49",
+      "value": "40",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1547,16 +1547,16 @@
     },
     {
       "label": "ETF Holdings",
-      "value": "496.6M oz",
+      "value": "502.2M oz",
       "change": "",
       "direction": "up",
       "note": "SLV"
     },
     {
       "label": "1M % Change",
-      "value": "+3.72%",
+      "value": "-2.78%",
       "change": "",
-      "direction": "up"
+      "direction": "down"
     }
   ],
   "intraday_date": "2026-12-22",
