@@ -1,26 +1,14 @@
 {
-  "updated_at": "2026-12-25T02:09:56Z",
+  "updated_at": "2026-12-25T09:52:41Z",
   "price": {
     "value": 42.62,
     "change": 0.0,
     "change_pct": 0.0,
-    "as_of": "9:09 PM ET"
+    "as_of": "4:52 AM ET"
   },
   "intraday": [
     {
-      "t": "04:49",
-      "p": 42.56
-    },
-    {
-      "t": "12:00",
-      "p": 42.59
-    },
-    {
-      "t": "16:55",
-      "p": 42.62
-    },
-    {
-      "t": "21:09",
+      "t": "04:52",
       "p": 42.62
     }
   ],
@@ -1573,9 +1561,9 @@
       "direction": "up"
     }
   ],
-  "intraday_date": "2026-12-24",
+  "intraday_date": "2026-12-25",
   "intraday_chart": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "source": "comex_futures",
     "points": [
       {
