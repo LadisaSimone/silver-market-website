@@ -1,14 +1,18 @@
 {
-  "updated_at": "2026-12-25T09:52:41Z",
+  "updated_at": "2026-12-25T17:02:02Z",
   "price": {
     "value": 42.62,
     "change": 0.0,
     "change_pct": 0.0,
-    "as_of": "4:52 AM ET"
+    "as_of": "12:01 PM ET"
   },
   "intraday": [
     {
       "t": "04:52",
+      "p": 42.62
+    },
+    {
+      "t": "12:01",
       "p": 42.62
     }
   ],
