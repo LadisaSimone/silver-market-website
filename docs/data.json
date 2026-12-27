@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:12:58Z",
+  "updated_at": "2026-12-27T18:33:09Z",
   "price": {
     "value": 42.62,
     "change": 0.0,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-22",
-        "close": 41.458041
-      },
-      {
         "date": "2026-12-23",
         "close": 41.457314
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-26",
-        "close": 42.625156
+        "close": 42.6248
+      },
+      {
+        "date": "2026-12-27",
+        "close": 42.625049
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-27",
-        "close": 43.322425
-      },
       {
         "date": "2026-11-28",
         "close": 43.23
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-26",
-        "close": 42.625156
+        "close": 42.6248
+      },
+      {
+        "date": "2026-12-27",
+        "close": 42.625049
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-23",
-        "close": 54.111837
-      },
       {
         "date": "2026-10-24",
         "close": 54.046
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-26",
-        "close": 42.625156
+        "close": 42.6248
+      },
+      {
+        "date": "2026-12-27",
+        "close": 42.625049
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-19",
-        "close": 80.834051
-      },
       {
         "date": "2026-04-20",
         "close": 79.908144
@@ -1430,7 +1426,11 @@
       },
       {
         "date": "2026-12-26",
-        "close": 42.625156
+        "close": 42.6248
+      },
+      {
+        "date": "2026-12-27",
+        "close": 42.625049
       }
     ]
   },
@@ -1438,85 +1438,85 @@
     "score": 4,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Elevated US Treasury yields at 5.03% remain the dominant bearish anchor, suppressing silver's appeal despite a 31.5% relative undervaluation versus gold and modest dollar weakness. The gold/silver ratio offers mean-reversion promise, but technical conditions lack the oversold extreme needed to trigger a confirmed reversal.",
-    "watch": "A decline in US 10Y yields below 4.90% or Fed dovish commentary in early January would signal meaningful relief to silver's yield-driven headwind.",
+    "summary": "Elevated US Treasury yields at 5.03% remain the primary headwind on silver despite ratio expansion to 85.7, which signals relative undervaluation but offers no near-term catalyst in a yield-constrained regime. Wall Street consensus targeting $50+ in Q1 2027 supports medium-term sentiment but cannot overcome near-term yield pressure.",
+    "watch": "US 10Y yield trajectory and Federal Reserve communications; a meaningful decline in real rates would validate the bullish ratio and analyst target narratives.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Elevated US Treasury Yields Persist",
+      "label": "Elevated US Treasury Yields Persist Despite Flat Session",
       "status": "risk",
       "icon": "bank",
-      "reason": "US 10Y at 5.03% remains restrictive for non-yielding silver; combined with flat day (+0bps) anchors opportunity cost headwind; DXY easing (-19bps) provides only modest offset."
+      "reason": "US10Y at 5.03% remains restrictive headwind on silver; DXY -13bps insufficient offset; quantitative data + macro consensus."
     },
     {
-      "label": "Gold/Silver Ratio Widens Above Historical Average",
+      "label": "Silver Undervalued vs Gold on Ratio Expansion",
       "status": "neutral",
       "icon": "flows",
-      "reason": "Ratio at 85.6 (+20.6 above historical average) signals silver undervaluation vs. gold; quantitative mean-reversion signal present but insufficient volume/COT data to confirm conviction strength."
+      "reason": "Gold/silver ratio 85.7, +20.7 above historical avg, signals relative undervaluation; quantitative signal present but no COT/positioning confirmation available."
     },
     {
-      "label": "Neutral Momentum with No Oversold Setup",
+      "label": "Bullish 2027 Outlook & Q1 $50+ Target Consensus",
+      "status": "supportive",
+      "icon": "people",
+      "reason": "Wall Street and analyst targets ($50+ Q1 2027) drive positive sentiment; multiple news sources confirm outperformance expectations vs gold."
+    },
+    {
+      "label": "Technical Setup",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 48.4 is neutral; -8.1% drawdown from 30d high is moderate but not at support level; absence of oversold extreme or confirmed bounce pattern limits bullish technical evidence."
-    },
-    {
-      "label": "News Sentiment",
-      "status": "neutral",
-      "icon": "people",
-      "reason": "News mostly reports price stability and 2027 outlook debates (AI bubble, government debt drivers); no compelling directional momentum in market tone; tone is cautiously analytical, not risk-on or risk-off."
+      "reason": "RSI 48.7 is mid-range neutral; -8.1% drawdown from 30d high shows weakness but no oversold mean-reversion setup; momentum unremarkable."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV fund flow data available; volume proxy only; confidence capped at Medium per data availability rules; insufficient evidence to establish directional conviction."
+      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of directional confirmation."
     },
     {
       "label": "Industrial Demand",
-      "status": "risk",
+      "status": "neutral",
       "icon": "industry",
-      "reason": "No sector-specific or industrial demand signals in provided data; news-only references are absent; score reflects absence of supportive industrial/photovoltaic/electronics demand evidence."
+      "reason": "No sector-specific or demand-side signals provided; score reflects absence of data."
     }
   ],
   "stories": [
     {
-      "title": "Silver Rate Today in Uttar Pradesh (26 Dec 2026) - Kotak Neo",
-      "summary": "Silver Rate Today in Uttar Pradesh (26 Dec 2026)Kotak Neo",
-      "time_ago": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CNTd2YVd6U1lrNjdIazh3dnRyYk9UTFk2ZU5xSE92TmdRekI1clpydjdaMFJURE9hYkt6RWNHVEllS0lpZzRkdDNsbm1tcVNMZ2V3bXpHMDcwUmdMeVR5Tmd0eWZaWjltMXhKWFYxUEZDRzQxN0NmaGZYcmFUUQ?oc=5"
+      "title": "Silver price prediction: Prices show signs of heading back above $50 per ounce in Q1, Peter Spina says - Traders Union",
+      "summary": "Silver price prediction: Prices show signs of heading back above $50 per ounce in Q1, Peter Spina saysTraders Union",
+      "time_ago": "2h ago",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRERTMjB1M0x0VW04SXBldzA2R1d3emh0ZmszTkFENzlSc19mY2NhdERPQmpLMEludjdyMlJsMDdGUk1PbFQxT0dYR0lfOWZkU3VMeWRPRkNvTldia1lnOE1OVmZwRHQzOXB6bHNNV2VCVXMzVlFmQUpWSFBnelBVUDkxYmg?oc=5"
     },
     {
-      "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows? - Livemint",
-      "summary": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?Livemint",
+      "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year - Livemint",
+      "summary": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next yearLivemint",
       "time_ago": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNjJqeTFRdWxRUHctNWhKSHVRdTQwaDJfRWExUlIxY3Vkei16T1VyVmItd3RVRjd0QmZucTF2UmpMekFFbFF0MUpUclJDSFpNVjV1WmVfTmhTRVpydVhHNlhSVWpqOHJpQXRIMGRlQjd0Z21Ob0xIQnItN2tETU42TGJGN3lFa1loTzdoR3BEejBXSGh6ZEJmMHJnMGNpVy1VRF9jSnlEcjd1dGJMUnBCVFJNc09EekNYX01XbjNLN193Wmx1a21LN2c4SndKUmdQeVhCbGhveHpYdXRLSUhodHZmc0Y3ZndrdnlkRnA0ZEVYWFBnUG54dWN0N0Q4QdIBgwJBVV95cUxQaU5OUkpuNk1mbGEzQ2pDQkowRzRFRXgwSjdGVXF4VFBBRjEyNDgtUjVYb29UeVVEU1JibHFSUWlIWlIxSUlpWXoydTBDUU8yZC1RY2xheVVhdVF5c2VlMkdiMmlETlJ0T3BOdXhKSms0NXpUTlU3WEMwQTN4eFhBNzRpbk53bXZDcFAyei04SllxQ0lYVVJQdzBXZ2NmamF5N2t4WTc0X2hNcWFVMi03ajMzOFNucHNJeml5bURUZ2M0QXJmZ3dWN1ZhRW8xalBLbTc4TkxySUdBYXo0Q2lJLUEyNHlYcEF5Q3NmNFFRR0UzMXJBdmkzdE5wanBzUUlXeDlB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTnJ0NHRfUjdXandGUVN4U0dkSFUxSmhZeTZPTmJleGFsbWhFeVZmQ1JfYld5RV90ajRxNV8yT21FdmtPdEtyV0kwX3pMQ3dqZnlPUzcxNFNTTjBvZ0UyMHRhUzhQRWdyRTRnZDFnR1AxcDZVbjljcXpxbFhKNlQ0MVExcjh5WEZpV0hicmVWLW5mUElaWUdmWmxIUVhfX2RFRjlWbTdXS2V4by1ycmxFMkt2aUNCOF9IRWNOc01FOXRYY3ZmdHI5V0k4dHJrdEpySEZ5VHFTcS1yV2U0OGwtMlBJS3Zud0lQdzJPeUluclRlNFRWY1hmUm9XcHFEZEwtcE04OHZB0gGLAkFVX3lxTFBpenVmX2gwVXo5V0VzZnhKUUt3R05ZUnpJaWtJb0hPTWY2RjJUR2dpYkowbWRXclB3eGFRVElScUZRc181SXRHZmt4dER5TmpYaDlIYXh3TmQtemhhN09xZDJreDRTdU42cWE3MXQxS25qa1RuNndXVlpaQzRzX01TVFN6dUVMcnNIMUpwS2RCcWpWcjczZUtKUGFTRlVfa2Z3RkE5TXBlOFp4Mmk5TDd3VkpjSUxZRlhwdU1obFVWZG9ldlFLT0ljQ3RHaXVfSXJSYWw2MVYwM1NXN2pqa1MxRWozVlN3ajE0TWRyZmRpNmFYTlh5NHU3N3lXb0tpTWNmUlJpUzJxNDR1MA?oc=5"
     },
     {
-      "title": "Gold and silver prices remain stable in a week - myRepublica",
-      "summary": "Gold and silver prices remain stable in a weekmyRepublica",
-      "time_ago": "8h ago",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0Z1TWVPb0Jwa0hLUWRlQzFHb3RYbHV0ZWFEZFB6U2U2b3pRZGxwOVg5LTdGVEtkVXJQY1RaTWdtQ1B1M0ExVF91Wm5KZDFrdHZNOEt4a1MwelhyWDBISmJoY25xV2pGd2xZZHZZVldwM0RGMmFJbWxLcnNnMFpkUmYzVlBmMTY2QndTTlhQRkl6T09vX3FfUG5NUks4c0RJNGxj?oc=5"
+      "title": "Gold and silver price outlook volatile amid thin trade - Mathrubhumi English",
+      "summary": "Gold and silver price outlook volatile amid thin tradeMathrubhumi English",
+      "time_ago": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZll6d0NZbW5CSHBqWGY0Q3BQT0puRkVIS2VETVhMZ3RURG5kT09yeFFPejFYT0xJSE1lSVVjbURZMWJmNEgzQ1BhVFc2UjZHdXVaczFEbnU2TWVpeDViYmZCTk9ndVlHZkFSVVNlRlRXVHNFMUZxcXVYVm5VUjZvOEtNd1NrRXY1UjVtaW1qZ3RLOUd4dmtKci1feXlBdUZIbWcxR1hIZ1RWVkZXVGc1QdIBtgFBVV95cUxNT3ZkeGxNU0xHSUdJN1BJY0xmMk1BNXR1elU0V1V0aDBvdy1scFdsQVpicDFUVDd3aTlBVU5Kc09RRDhiS3JnZDN2Z3d1azBhOHZqTG9fWTZZdUJBenVHeG1KMlZSbFYxSzVKVEFuU2hvcjN2Rlpuc3hSYWpzc01lNmxWMnlqWVAyN2Zfb0pPSDYtdTE0WF9xSVZINWxfT2tyUVFNTmM3SkZneS02UGx6dFI3M1BSdw?oc=5"
     },
     {
-      "title": "Gold, silver prices today (December 26): Check rates across major Indian cities - Mathrubhumi English",
-      "summary": "Gold, silver prices today (December 26): Check rates across major Indian citiesMathrubhumi English",
-      "time_ago": "14h ago",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFZkaFJGaFp5WU9TSFhUOTh5SEdlcnJfejFxZVBZaXFlTVl0N1FkeFdOdjFYdmo2VmctYjRYQVNNcjhTYlYxeTV6a0s5VUhWQzNucXR2aGNXNlI2YjFESU1Ua3dHSDhrc05CWlBvTURXQzB4TFJCMnM4c2c4ZXVmZFFjUDR1V1BfdzdGcllMMzNKRGNTSUtoRnotcDdHTDBjdlBGbVN5V1VBblJqNDdv0gG0AUFVX3lxTFB4M2ctMHUycnVlQkQ1V1NFLUNvX0F3dXpYcDNWbXctYjN1VGdRNXdnc1dYbFJNQ1VZWlZrdlc4dU9PNHlua3d4TmhqWTJOdmJBRzlpb09WcVV6bDNXNGZibHVvYUVlR0tvZGJ3UVo0SlNVVlM2Z25rSXJZWE12T0FoQ21RcVJfaG9ISXdzTlJ1NTBkU1NJaFpVU3BPdEZEb29YZF80a2dDdmNMTkVvbnZlcEQ4RA?oc=5"
+      "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say? - Livemint",
+      "summary": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?Livemint",
+      "time_ago": "6h ago",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGMxR0FXeXR3YW9fWWluMjNGcUJJcjVVQ1NmYlpzb3lTWTljeGZveERvNXFuQThzVjZuQmgtU0JtVWtuSDRTWDhEUFQ3ZjBnSkpqTGFnVzE4VkhKZnV6WERFTjJucEota1lmZXh6YzVOQ1pLd044ZWJNZWRVckpTREhRQ29WZTVYbEtVcDZwak9kWEpvUVJEWEU2WmlfdGpHdFBlUUxSTU8wUWRsekFlQ2NtYjNCZkNwdExONERrVXU4LW1SbXFJWDNha0JPU0NTbGJyd0V1WU9yeUdyd0gxWk9ta2s3ejI2bkp1X3B5QkZOMG1Qa3oxTkhEUDBsNHgxQUZDekdtYWZhQdIBjwJBVV95cUxPSGtTRXZqWF9GWjcwZENrNWNqVENJb0lsVElsQXdUT1JyVlBtSlhTMEgxWXhKbHlFR1o4aTV4NmwwZENWaXlWVVNNdk1CUFZtdWMxM2RtYjVTOGFsbUVmNnBDdVJES1JhQ2d3Uk9VS05sMTNyOXJIN3IyVHo5cG1iWHhOYUt1LTBxRUlMQUdDZHh1dFRzZ1kyYWZRdDNEZ0dScjI0R183cWFNY0ZsaTNXZlhYTWwwbko3REV6N01jaVRxWXVramo5M1R6a29YVmRRV3lSbjRVZ0gzSTRWNkJzb2tmYXU4cnZvSDVMbUwwd3pLRWlpdkFYTmh6dDQ3WDhqM0JwZklkaE9uaWp0ZFkw?oc=5"
     },
     {
-      "title": "Gold, silver prices today, 26 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata - Livemint",
-      "summary": "Gold, silver prices today, 26 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and KolkataLivemint",
-      "time_ago": "15h ago",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORWl2bjRwVzB1dXB0WFRoN09ubk84RlZUYlJpVmd0VF9SdlA1VjB0aUdVcVJna2dfeG1LYUt2T3ZJYnJiTlk0VS05Sk9LSmVYVDJDN3lmTG8tcE5uX0hBV1VnakRHdnJyX1Q0UGVaSTE0bDNXUnJlQ2tUZkVFV2RnOWV2NEF0RFYxdjdITEVHSG1mUTlpZWNoZVQ4X3QyaWtPRWdwWHFUZ0FlX2FGUXNFbEJyNVVORTVNQmh5bzVSbExkNWxEOHdTSGl2VW1KMVFrRGI3U1ZNbDZQeW14UG9Cc0dKVDJsaG5GR3lGTGt1dzdtMnJoZnNWT0JWSk5weEdCcFR2c09nLTRVd9IBjwJBVV95cUxNd3dPUHdlenJuSG9sNi1YRU13dWpoYUt3UVhTaHlVVTdvaUtRQXd2LVROd2lPbG9WV29fWGx4UnJaeXNGdXVNUWRDSEZoNmpueFB5V21IV0o2MHlVTHI5SUhCZVlWV3JhTjhCTl85ekZqRkJMdUJRXzh4b0VacmZ5YWxvS0hFMm5GMnU1RTJicG5ibE42X3I5RFo5YkFVb1BMei1mZEFyVEM4Q1hvc0Vqa1B3bG1nX1BKQ21qb1FUT2UyMFplMzdfQUVwcFBReE8xRjB6YnVlaVp0ZjJwcXRzOGl5NHlfdXlKbllKWk92SFhBeG1yZnBzamwzMC1QWUZPMkpMU0FKTkdMRjFqWnFv?oc=5"
+      "title": "Gold and silver prices remain unchanged in Nepali market - Khabarhub",
+      "summary": "Gold and silver prices remain unchanged in Nepali marketKhabarhub",
+      "time_ago": "10h ago",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iallKM1JVdjkyaFRheGx1OGc4ZkttRmhvb2dvSXBvUERMX0NUMWg0VE1fM1ZsWHZrYzJ6NnNiSVN4SzN0Y2NEVWk1THlhQXB4R2dLaFVxTkw?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "106.06",
-      "change": "-0.19%",
+      "value": "106.12",
+      "change": "-0.13%",
       "direction": "down"
     },
     {
@@ -1533,13 +1533,13 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "85.6",
+      "value": "85.7",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "48",
+      "value": "49",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1560,7 +1560,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-1.61%",
+      "value": "-1.40%",
       "change": "",
       "direction": "down"
     }
