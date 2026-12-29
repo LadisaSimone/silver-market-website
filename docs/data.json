@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:31:35Z",
+  "updated_at": "2026-12-29T20:55:02Z",
   "price": {
     "value": 42.23,
     "change": 0.1,
@@ -19,10 +19,6 @@
   "history": {
     "1W": [
       {
-        "date": "2026-12-24",
-        "close": 42.461882
-      },
-      {
         "date": "2026-12-25",
         "close": 42.626978
       },
@@ -36,14 +32,14 @@
       },
       {
         "date": "2026-12-28",
-        "close": 41.876798
+        "close": 41.880681
+      },
+      {
+        "date": "2026-12-29",
+        "close": 42.098432
       }
     ],
     "1M": [
-      {
-        "date": "2026-11-29",
-        "close": 43.491406
-      },
       {
         "date": "2026-11-30",
         "close": 43.866597
@@ -158,14 +154,14 @@
       },
       {
         "date": "2026-12-28",
-        "close": 41.876798
+        "close": 41.880681
+      },
+      {
+        "date": "2026-12-29",
+        "close": 42.098432
       }
     ],
     "3M": [
-      {
-        "date": "2026-10-25",
-        "close": 54.057742
-      },
       {
         "date": "2026-10-26",
         "close": 54.129124
@@ -420,14 +416,14 @@
       },
       {
         "date": "2026-12-28",
-        "close": 41.876798
+        "close": 41.880681
+      },
+      {
+        "date": "2026-12-29",
+        "close": 42.098432
       }
     ],
     "1Y": [
-      {
-        "date": "2026-04-21",
-        "close": 78.263022
-      },
       {
         "date": "2026-04-22",
         "close": 78.043708
@@ -1430,99 +1426,97 @@
       },
       {
         "date": "2026-12-28",
-        "close": 41.876798
+        "close": 41.880681
+      },
+      {
+        "date": "2026-12-29",
+        "close": 42.098432
       }
     ]
   },
   "outlook": {
-    "score": 3,
+    "score": 4,
     "label": "Moderately Bearish",
     "sentiment": "bearish",
-    "summary": "Strengthening US dollar and elevated 10-year yields are suppressing silver valuations today, with 19 articles reinforcing bearish macro headwinds and zero bullish recovery narratives. Silver's relative undervaluation versus gold (86:1 ratio) offers mild technical appeal but remains overshadowed by near-term dollar momentum and Fed rate expectations.",
-    "watch": "US 10-year yield direction and any shift in Fed rate-cut expectations; a meaningful decline in nominal yields could reset silver's risk-reward.",
+    "summary": "Elevated US real yields and a strengthening dollar are weighing on silver's opportunity cost today, pushing the metal lower despite structural undervalue against gold. Technical oversold conditions remain absent, limiting mean-reversion support below current levels.",
+    "watch": "Movement in US 10-year yields and any Fed commentary shift; a 10+ basis point decline in yields would materially improve silver's macro setup.",
     "updated_at": "Snapshot from 9:00 AM ET \u2014 may differ from live price"
   },
   "drivers": [
     {
-      "label": "Strong Dollar And Rate Hike Headwinds",
+      "label": "Elevated Us Real Rates And Strong Dollar",
       "status": "risk",
       "icon": "bank",
-      "reason": "DXY +14bps, US10Y at 5.04%, and 19 articles citing dollar strength and Fed rate hike fears create sustained macro bearish pressure on silver valuations."
+      "reason": "DXY +34bps and US10Y 5.06% represent twin headwinds; rising dollar and yields directly reduce silver's opportunity cost and foreign buyer appeal."
     },
     {
-      "label": "Overwhelming Negative Sentiment",
+      "label": "Bearish Technical Structure And $40 Target",
       "status": "risk",
       "icon": "people",
-      "reason": "19 of 20 news articles report price declines, selling pressure, and macro headwinds with zero bullish counterarguments; uniform risk-off tone amplifies bearish conviction."
+      "reason": "Multiple news sources cite bears eyeing $40 level and persistent bearish structure; -2.32% move breaks 2% threshold and aligns with downside narratives."
     },
     {
-      "label": "Silver Undervalued Vs Gold Signal",
-      "status": "neutral",
-      "icon": "flows",
-      "reason": "Gold/silver ratio at 86.1 (+21.1 above historical average) suggests technical undervaluation, but macro headwinds and sentiment override any relative-value mean-reversion appeal."
-    },
-    {
-      "label": "Technical Setup",
+      "label": "Silver Undervaluation Vs Gold Contradicted By Macro Pressure",
       "status": "neutral",
       "icon": "trend",
-      "reason": "RSI 42.9 is mid-range neutral; -9.5% drawdown from 30d high shows weakness but no oversold mean-reversion setup; mixed technical picture lacks bullish conviction."
+      "reason": "Gold/silver ratio 86.5 is +21.5 above historical average, signaling silver undervalue, but macro headwinds and neutral RSI 44.0 prevent bullish technical confirmation."
     },
     {
       "label": "ETF Flow Signal",
       "status": "neutral",
       "icon": "flows",
-      "reason": "No direct SLV flow data available; volume proxy only infers directional bias but magnitude of institutional positioning remains unconfirmed."
+      "reason": "No direct SLV flow data available; volume proxy only; score reflects absence of confirmatory evidence for directional conviction."
     },
     {
       "label": "Industrial Demand",
       "status": "neutral",
       "icon": "industry",
-      "reason": "No industrial sector signals, manufacturing PMI, or demand catalysts mentioned in news or data; absence of evidence precludes scoring beyond neutral default."
+      "reason": "No sector-specific or industrial demand signals in available data; score reflects information gap rather than demand weakness."
     }
   ],
   "stories": [
     {
-      "title": "Silver Price Today: Silver Falls 1.54% on December 28, 2026 - USA Today",
-      "summary": "Silver Price Today: Silver Falls 1.54% on December 28, 2026USA Today",
-      "time_ago": "2h ago",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0pQYkZFczN2ekt1T1haRkN0MU5DaTZkU1pWLWdIV0xXZC1Jc1QzaUpLZ0k5NnlPVEdXenNtUXE2ZW1kd1ZvUHNrck5qYWdMRDVwdGJ4UGhpZi0yZjVNTXVHVE1fOFhtTFN1djc0TFJBLUNHYzhZckwtV0FTWG1IaG9GdjNqU2FhZl9ZNVgtZFFraEZ6bmIzekN0dndsY3EzLVZxSGhR?oc=5"
+      "title": "Silver Rate Today in Panchkula, 30 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
+      "summary": "Silver Rate Today in Panchkula, 30 Dec 2026 - Live Silver Prices Per 10gm & kgKotak Neo",
+      "time_ago": "58m ago",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rWUZVeFVPekdBQW5GVV9fU3pSSTFVS3gzcWJSWjEwVWpGYzF0elBmX0JDTXE1MG5qVlNkenpHMmhwNHFzVS1qVXZUZ0VTZ1NKSGpYRzRtOEpIRVZKWG5lUFBBc0dtM0ZIVDI5dDFnNTl2bTNmcDFrOQ?oc=5"
     },
     {
-      "title": "Hecla Mining Stock Down 67%: Is It Undervalued? - U.S. Gold Bureau",
-      "summary": "Hecla Mining Stock Down 67%: Is It Undervalued?U.S. Gold Bureau",
-      "time_ago": "7h ago",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQR3BUd2toRVVrTmpGT3A4RXFsT05LdFk3X1JCVHJWNUYwTDVSaHMwZkxkZUl5OERhenhWZGpQY0x2UkI2Rnc2MDMzcXExbFBJZ0FaalgzMmlmbmx6bEIwMXVLenAwMlZOM0E?oc=5"
+      "title": "Silver Price Forecast: Bears eye $40 despite improving MACD - www.tmgm.com",
+      "summary": "Silver Price Forecast: Bears eye $40 despite improving MACDwww.tmgm.com",
+      "time_ago": "1h ago",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVWJCQVZQUVNWLXhZT2lrOVcyalZxZVZDOEltUzZLdk83cERRVkw3Mjc4NkIzblV6UG1TNFA0TUhaVW90RG05ZjA0OWE3VmhJV3cxaHVxM0g1aE9KUE1qQzc3VHZxWWFoQnNMUnVKMXdMTWV0SlhKS0Z5X1pqWWJLV0xyblBFRncyS1FzQjgyZTg5cmZ6eGNWc3MyZ3BuLXI3c3NYNDBHRUd6U3JHTXdJbHpoeFRUaW13N0w4SVVrSmxiNEhK?oc=5"
     },
     {
-      "title": "Gold Rate Today, Dec 28: Precious Metal at Rs 1.25 Lakh/10g; Check City-wise Gold and 999 Silver Prices - APAC Media",
-      "summary": "Gold Rate Today, Dec 28: Precious Metal at Rs 1.25 Lakh/10g; Check City-wise Gold and 999 Silver PricesAPAC Media",
-      "time_ago": "7h ago",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEpKVGlvdC1TZ1Vka0d0dkwzMkVuMVM0UmJDdHg1dm1DdTRrb0pWaHNtd1BQdEpmNWxyUlNTNjhCemVJd09UWnNtNHdMbUtocXQzTHRPRGdKY20weldNdTZ0Y1NsbktfSkF4Qm9JaUk5em5qc2RrMnVmNy00SFdXMGxNVllqTEU1NDFfbkM1bW9RdVJTeGR2WVpyQ1otQXY2c0lGWA?oc=5"
+      "title": "Silver Price Today: Silver Falls 2.19% on December 29, 2026 - USA Today",
+      "summary": "Silver Price Today: Silver Falls 2.19% on December 29, 2026USA Today",
+      "time_ago": "1h ago",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNalVNRHlLOTZtR2xWVFFOSVdjODZMZ1Q2XzdZS3dvNW43bGg3a0MtRVN4dTR3NlRndER2Zkh6N1ppNnN0WDNLWFY3N2R2SWViYUNsc09JeFRwOHFuVGMzd3NSVHp5eEFSRE1lUFNtV3h1YW56X28xOWVpSEx4alNIQkFXZmxfTWhuS1dibUJjODNqNEhJbFNrYkZXejJRS1dzdXU5RDBn?oc=5"
     },
     {
-      "title": "Gold, Silver Prices Slide on Strong Dollar, US Rate Hike Fears - Rediff MoneyWiz",
-      "summary": "Gold, Silver Prices Slide on Strong Dollar, US Rate Hike FearsRediff MoneyWiz",
-      "time_ago": "10h ago",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFJhRnpRNGtiTlVnN0UwLVhrNGhfRll5MzNaYWl6aGpuUURHNFVwZmpzZF9NRnlQWHdOVEZWM2pKNTFBaTI0Vm9LMTRQUWtKTXZ0OEJBY1JGSU1XQ1BONG9XUjVxSG5oRXpLM3BteEhWb3AxdHJIdXNULW1TMUVidTRLTnUxUHZ3OEZSbFN0eHRiQzlFaE5GOTV5cjNOZnBWSTUyT0U2UVdFWnFNZUl2NWZn0gG3AUFVX3lxTE15UlI1b1ZKOFgzTHVxY29WUlJQUkJrZXdYenpORzVuazZwQkEyaElnV1BHdWRsZWpZSExXYzRsSWRPcEhHVy1MVmlISi1RczFpNU5GNDgyRU1NckNkaU1jLXQ3MExUV0FxazRRM0tXR1FvMGkzbEVCUmFnWWw0aW9yb2xSSXRyT2JTa0s0RXhFeVhTaTJzN3ZyWW03dVdNS1QwVmktUkJOdTdsSTY4cm9wVUxDbGZFQQ?oc=5"
+      "title": "$40 in Bears\u2019 Sights Despite Improving MACD: Silver Price Forecast - www.tmgm.com",
+      "summary": "$40 in Bears\u2019 Sights Despite Improving MACD: Silver Price Forecastwww.tmgm.com",
+      "time_ago": "1h ago",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVZJT3AzN1hUb1R0ZWxtT2tpUndXMjZDNXNxTkpFS2l3UU04ZGlOelJWRWE3NXdDTzF0b1dkSnoxS1JQYzJ6VEE2bXprQWtGcjNSaHZjeTltWmI4d20xV0NoWF9wQWEzWWpZalR1cE1QYmJJLUVfZmhKYmt3bE5OOVVwaDhxR1cyb1V5ZlNGTV82Tm5ZNDFnLUY5a05DUmpGUnRRVXlBb2FlWTd6TlhNNWpVMFhOVmtrTDhhbDdBZno5Zw?oc=5"
     },
     {
-      "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates - Livemint",
-      "summary": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares ratesLivemint",
-      "time_ago": "10h ago",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNFJUakxCTE5NQW9kZ2hLcDl0QjNBX0tmdW1GYU9KNkNpMEdxWWVKc1k3MEFCVWFmMzN0Q0NISnRieGRRRDhxNERxdFduWXRiZDZjUEFzQmVfbzFOY2NTSmpzMjRLaU04VDdCZ21WdjZfaUpSc25FN3Z0b0p6UF90Mlk0Z080WmhLcU1NQlgzWnlUdVRrNW0wRWoweXpzT1JheEc5QlFrODlEaTY4VVRBSklqLTRMOUxZT3FSZUhLa1RmZHdzZWxTOFlCbVFKQ3RDZGR0VDBlTTdrYUh5U3NzUGZXUnY4eE1ZSjV6VnBkamc3Z2M3dG5ReNIB_gFBVV95cUxNRHhmaU5zYnQxbkZxdnJRSE1kUkNhWkE5SXd5NzVMSmJ0bk5IZUluN2NuSmN3a3I2WW1aTGY5TGktTTlpUHNtLTBqaXJhOHp0SzFjcU9BMXhfOHZlOGZFTzNaaGF5Nld0M0V3dW1KOUdPWkgwZjZ5TEZQMFQ0MGVnbElic1lDX0szV3VTMk5CY0t6dExZS2dnSkUzZi1ld2ZXdmE0WEhmQ3VLVEo5ZGwwejRJOHFKbzRCQklDOTEybDJqZWdKOWFDWXFzOU15VzlzWlBoWS01S0xTcmlQaVB4M3B1T1J4czhkTGx2c2t1ZVVLRm1WZ01LdnNrTTdYZw?oc=5"
+      "title": "Silver Price Forecast: Is $40 in bears\u2019 sights despite an improving MACD? - www.tmgm.com",
+      "summary": "Silver Price Forecast: Is $40 in bears\u2019 sights despite an improving MACD?www.tmgm.com",
+      "time_ago": "1h ago",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlpWVHhsS0pOTENrSndjUFVjVTJwNEdWNWxCOEs1YWFXdUUxMTU4SzNTSXlMSUFXQl9WdDktTzBXYWtEWEk1LUhrSWt3aU8zRTFQY2ZMWjJLMi13MkU3VzRoY1pGcHE5TVV5VzJPeXhFYTR5Qy13cWJ6OTgwT3BSQ0NaUUhremtPcUdZQXJUZ0FYNHRJU1JTbDcyNUhlR2R2SEM1V1lWWi1XRHIwdHpnTDNSQ0ozcVpDUG9jY2d3aExLYXdR?oc=5"
     }
   ],
   "metrics": [
     {
       "label": "DXY (USD)",
-      "value": "106.42",
-      "change": "+0.14%",
+      "value": "106.80",
+      "change": "+0.34%",
       "direction": "up"
     },
     {
       "label": "US 10Y Yield",
-      "value": "5.04%",
-      "change": "+0.01",
+      "value": "5.06%",
+      "change": "+0.03",
       "direction": "up"
     },
     {
@@ -1533,13 +1527,13 @@
     },
     {
       "label": "Gold/Silver",
-      "value": "86.1",
+      "value": "86.5",
       "change": "",
       "direction": "up"
     },
     {
       "label": "RSI (14)",
-      "value": "43",
+      "value": "44",
       "change": "",
       "direction": "down",
       "note": "Neutral"
@@ -1560,7 +1554,7 @@
     },
     {
       "label": "1M % Change",
-      "value": "-3.71%",
+      "value": "-4.03%",
       "change": "",
       "direction": "down"
     }
