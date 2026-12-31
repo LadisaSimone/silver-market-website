@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-31T00:19:13Z",
+  "updated_at": "2026-12-31T07:40:46Z",
   "price": {
-    "value": 40.41,
-    "change": -0.03,
-    "change_pct": -0.08,
-    "as_of": "7:18 PM ET"
+    "value": 42.25,
+    "change": 1.8,
+    "change_pct": 4.46,
+    "as_of": "2:40 AM ET"
   },
   "intraday": [
     {
-      "t": "05:17",
-      "p": 41.08
-    },
-    {
-      "t": "13:15",
-      "p": 40.36
-    },
-    {
-      "t": "19:18",
-      "p": 40.41
+      "t": "02:40",
+      "p": 42.25
     }
   ],
   "history": {
@@ -1563,23 +1555,10 @@
       "direction": "down"
     }
   ],
-  "intraday_date": "2026-12-30",
+  "intraday_date": "2026-12-31",
   "intraday_chart": {
-    "date": "2026-12-30",
-    "source": "spot_snapshots",
-    "points": [
-      {
-        "t": "05:17",
-        "pct": 0.0
-      },
-      {
-        "t": "13:15",
-        "pct": -1.753
-      },
-      {
-        "t": "19:18",
-        "pct": -1.631
-      }
-    ]
+    "date": "2026-12-31",
+    "source": null,
+    "points": []
   }
 }
