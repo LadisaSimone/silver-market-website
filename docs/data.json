@@ -1,14 +1,18 @@
 {
-  "updated_at": "2027-01-01T10:40:29Z",
+  "updated_at": "2027-01-01T18:43:08Z",
   "price": {
     "value": 42.26,
     "change": 0.0,
     "change_pct": 0.0,
-    "as_of": "5:40 AM ET"
+    "as_of": "1:42 PM ET"
   },
   "intraday": [
     {
       "t": "05:40",
+      "p": 42.26
+    },
+    {
+      "t": "13:42",
       "p": 42.26
     }
   ],
@@ -1558,7 +1562,16 @@
   "intraday_date": "2027-01-01",
   "intraday_chart": {
     "date": "2027-01-01",
-    "source": null,
-    "points": []
+    "source": "spot_snapshots",
+    "points": [
+      {
+        "t": "05:40",
+        "pct": 0.0
+      },
+      {
+        "t": "13:42",
+        "pct": 0.0
+      }
+    ]
   }
 }
